@@ -8,5 +8,5 @@ homepage of this project: https://github.com/team-moeller/better-access-charts.
 Download Chart.js and unzip the files to the folder where the demo database is located.
 You will find the latest release here on Github: https://github.com/chartjs/Chart.js
 
-### 3. Set browser compatibility in registry
-Add a new key to set registry to set the browser compatibility.
+### 3. Specify the Feature Browser Emulation in the registry
+You will find a good explanation on this topic and instructions on what to do specifically on this page by Daniel Pineault: https://www.devhut.net/2019/10/18/everything-you-never-wanted-to-know-about-the-access-webbrowser-control/#Emulation
