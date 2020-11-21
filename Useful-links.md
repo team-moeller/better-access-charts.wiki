@@ -1,0 +1,18 @@
+On this page I will post some useful links related to the web browser control and chart.js.
+# Web browser control
+* Microsoft documentation WebBrowserControl object (Access):
+  * https://docs.microsoft.com/en-us/office/vba/api/access.webbrowsercontrol
+* Everything You Never Wanted to Know About the Access WebBrowser Control:
+  * https://www.devhut.net/2019/10/18/everything-you-never-wanted-to-know-about-the-access-webbrowser-control/
+* MS Access – Improved Charting:
+  * https://www.devhut.net/2019/10/10/ms-access-improved-charting/
+
+# Chart.js
+* Homepage of Chart.js:
+  * https://www.chartjs.org/
+* Official docu:
+  * https://www.chartjs.org/docs/latest/
+* Samples:
+  * https://www.chartjs.org/samples/latest/
+* Youtube Video Einführung:
+  * https://www.youtube.com/watch?v=P4QY81Ym1rE
