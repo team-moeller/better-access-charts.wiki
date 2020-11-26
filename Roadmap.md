@@ -1,7 +1,7 @@
 # Objectives of this document
 This document is intended to provide an overview of the further development. It's not about listing every single little feature. It's much more about conveying the big picture of the next steps.
 
-# Level 0: Complete the proof of concept
+# ✔Level 0: Complete the proof of concept
 The first step is to prove that the principle works. In addition, dependencies should be identified and, if possible, eliminated.
 
 This eliminates the main risks and nothing stands in the way of further development.
