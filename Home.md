@@ -7,7 +7,7 @@ Take a look at the [roadmap](wiki/roadmap) to get an idea what is coming next.
 Visit the documentation
 
 ## Prerequisits
-Learn about [prerequisits](wiki/prerequisits) to get started.
+Learn more about [prerequisits](wiki/prerequisits) to get started.
 
 ## Useful links
-Some [useful links](wiki/useful links) to learn more about chart.js or the webbrowser control.
+Some [useful links](wiki/useful-links) to learn more about chart.js or the webbrowser control.
