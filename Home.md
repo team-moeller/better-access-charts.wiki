@@ -1,9 +1,13 @@
 Welcome to the better-access-charts wiki!
 
-Take a look at the raodmap to get an idea what is coming next
+## Roadmap
+Take a look at the [roadmap](wiki/roadmap) to get an idea what is coming next
 
+## Documentation
 Visit the documentation
 
-Learn about prerequisits
+## Prerequisits
+Learn about [prerequisits](wiki/prerequisits) to get started.
 
-Some usefull links
+## Usefull links
+Some [usefull links](wiki/usefull links) to learn more about chart.js or the webbrowser control.
