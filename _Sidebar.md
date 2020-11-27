@@ -1,3 +1,3 @@
 * documentation
-* * properties
-* * methods
+* properties
+* methods
