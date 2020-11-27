@@ -1,12 +1,12 @@
 This page gives an overview of the documentation for Better Access Charts.
 
 ### Properties
-* [Control](wiki/Control)
+* [Control](Control)
 
-* [ChartType](wiki/ChartType)
+* [ChartType](ChartType)
 
-* [DataSourceObjectName](wiki/DataSourceObjectName)
+* [DataSourceObjectName](DataSourceObjectName)
 
-* [DataSourceSQLStatement](wiki/DataSourceSQLStatement)
+* [DataSourceSQLStatement](DataSourceSQLStatement)
 
-* [DataSourceRecordset](wiki/DataSourceRecordset)
+* [DataSourceRecordset](DataSourceRecordset)
