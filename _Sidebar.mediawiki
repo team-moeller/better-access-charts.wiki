@@ -1,7 +1,7 @@
 * [[roadmap|Roadmap]]
 * [[documentation|Documentation]]
 ** Methods
-*** DrawChart
+*** [[drawchart|DrawChart]]
 ** Properties
 *** [[charttype|ChartType]]
 *** [[control|Control]]
