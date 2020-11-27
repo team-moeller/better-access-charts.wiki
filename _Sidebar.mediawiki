@@ -1,7 +1,9 @@
-* roadmap
-* documentation
-** properties
-*** control
-** methods
-* useful links
-* prerequisites
+* Roadmap
+* Documentation
+** Methods
+*** DrawChart
+** Properties
+*** ChartType
+*** Control
+* Useful links
+* Prerequisites
