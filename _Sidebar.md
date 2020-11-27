@@ -1,3 +1,0 @@
-* documentation
-* properties
-* methods
