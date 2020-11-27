@@ -1,6 +1,6 @@
 * [[roadmap|Roadmap]]
 * [[documentation|Documentation]]
-** Methods
+** [[documentation#methods|Methods]]
 *** [[drawchart|DrawChart]]
 ** Properties
 *** [[charttype|ChartType]]
