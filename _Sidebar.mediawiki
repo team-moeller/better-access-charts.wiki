@@ -1,4 +1,4 @@
-* Roadmap
+* [[wiki/roadmap|Roadmap]]
 * Documentation
 ** Methods
 *** DrawChart
