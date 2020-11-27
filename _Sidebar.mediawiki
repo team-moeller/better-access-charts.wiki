@@ -5,5 +5,8 @@
 ** Properties
 *** [[charttype|ChartType]]
 *** [[control|Control]]
+*** [[datasourceobjectname|DataSourceObjectName]]
+*** [[datasourcerecordset|DataSourceRecordset]]
+*** [[datasourcesqlstatement|DataSourceSQLStatement]]
 * [[useful-links|Useful links]]
 * [[prerequisites-to-get-started|Prerequisites]]
