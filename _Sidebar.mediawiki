@@ -2,7 +2,7 @@
 * [[documentation|Documentation]]
 ** [[documentation#methods|Methods]]
 *** [[drawchart|DrawChart]]
-** Properties
+** [[documentation#properties|Properties]]
 *** [[charttype|ChartType]]
 *** [[control|Control]]
 *** [[datasourceobjectname|DataSourceObjectName]]
