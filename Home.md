@@ -1,7 +1,5 @@
 Welcome to the better-access-charts wiki!
 
-toc::[]
-
 ## 🗺 Roadmap
 Take a look at the [roadmap](wiki/roadmap) to get an idea what is coming next.
 
