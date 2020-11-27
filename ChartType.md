@@ -2,8 +2,8 @@
 ChartType
 
 ## Description:
-You can specify the chart type here.
-The following values are possible:
+Here you can specify the chart type.
+The following values are available:
 * Line
 * Bar
 * Radar
