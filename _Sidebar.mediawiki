@@ -3,7 +3,7 @@
 ** Methods
 *** DrawChart
 ** Properties
-*** ChartType
-*** Control
-* Useful links
-* Prerequisites
+*** [[charttype|ChartType]]
+*** [[control|Control]]
+* [[useful-links|Useful links]]
+* [[prerequisites-to-get-started|Prerequisites]]
