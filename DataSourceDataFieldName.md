@@ -13,4 +13,4 @@ myChart.DataSourceDataFieldName = "Dataset1"
 ```
 
 ## Related to:
-[DataSourceObject](DataSourceObject), [DataSourceRecordset](DataSourceRecordset), [DataSourceSQLStatement](DataSourceSQLStatement)
+[DataSourceObjectName](DataSourceObjectName), [DataSourceRecordset](DataSourceRecordset), [DataSourceSQLStatement](DataSourceSQLStatement)
