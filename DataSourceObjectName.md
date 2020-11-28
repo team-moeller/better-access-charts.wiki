@@ -10,11 +10,13 @@ You can transfer the name of a table or a query as the DataSourceObject.
 --
 
 ## Sample code:
+```vba
 myChart.DataSourceObjectName = "tbl_DemoData"
-
+```
 or
-
+```vba
 myChart.DataSourceObjectName = "qry_DemoData"
+```
 
 ## Related to:
 --
