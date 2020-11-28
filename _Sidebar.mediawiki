@@ -5,6 +5,7 @@
 ** [[documentation#properties|Properties]]
 *** [[charttype|ChartType]]
 *** [[control|Control]]
+*** [[DataSourceDataFieldName|DataSourceDataFieldName]]
 *** [[datasourceobjectname|DataSourceObjectName]]
 *** [[datasourcerecordset|DataSourceRecordset]]
 *** [[datasourcesqlstatement|DataSourceSQLStatement]]
