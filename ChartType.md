@@ -17,7 +17,9 @@ The following values are available:
 BarChart
 
 ## Sample code:
+```vba
 myChart.ChartType = chChartType.Line
+```
 
 ## Related to:
 --
