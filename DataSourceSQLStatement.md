@@ -8,7 +8,9 @@ With this property you pass a sql statement that delivers the data to be display
 --
 
 ## Sample code:
+```vba
 myChart.DataSourceSQLStatement = "Select * from tbl_DemoData order by pkid desc"
+```
 
 ## Related to:
 --
