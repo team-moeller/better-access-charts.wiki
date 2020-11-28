@@ -10,5 +10,8 @@ This eliminates the main risks, and nothing stands in the way of further develop
 This step is about enabling simple data binding. The project only makes sense if it is possible to generate a chart directly from the data of a table, a query, or a recordset. It should also be possible to select the chart type.
 
 These two steps provide the essential functions for creating charts.
+# Level 2: Simple enhancements
+This step is about adding simple enhancements to the chart. First it should be possible to add a title and a legend and specify its positions.
+
 # Level next
 In the further expansion stages, it will be a matter of gradually implementing further options to influence the appearance of the chart.
