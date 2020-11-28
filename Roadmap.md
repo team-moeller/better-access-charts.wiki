@@ -7,7 +7,7 @@ The first step is to prove that the principle works. In addition, dependencies s
 This eliminates the main risks, and nothing stands in the way of further development.
 
 ## ✔Level 1: Simple data binding
-This step is about enabling simple data binding. The project only makes sense if it is possible to generate a chart directly from the data of a table, a query, or a record set. It should also be possible to select the chart type.
+This step is about enabling simple data binding. The project only makes sense if it is possible to generate a chart directly from the data of a table, a query, or a recordset. It should also be possible to select the chart type.
 
 These two steps provide the essential functions for creating charts.
 # Level next
