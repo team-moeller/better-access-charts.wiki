@@ -10,6 +10,8 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataSourceDataFieldName](DataSourceDataFieldName)
 
+* [DataSourceLabelFieldName](DataSourceLabelFieldName)
+
 * [DataSourceObjectName](DataSourceObjectName)
 
 * [DataSourceRecordset](DataSourceRecordset)
