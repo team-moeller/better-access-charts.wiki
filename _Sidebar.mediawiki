@@ -6,6 +6,7 @@
 *** [[charttype|ChartType]]
 *** [[control|Control]]
 *** [[DataSourceDataFieldName|DataSourceDataFieldName]]
+*** [[DataSourceLabelFieldName|DataSourceLabelFieldName]]
 *** [[datasourceobjectname|DataSourceObjectName]]
 *** [[datasourcerecordset|DataSourceRecordset]]
 *** [[datasourcesqlstatement|DataSourceSQLStatement]]
