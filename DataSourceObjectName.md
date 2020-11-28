@@ -19,4 +19,4 @@ myChart.DataSourceObjectName = "qry_DemoData"
 ```
 
 ## Related to:
---
+[DataSourceRecordset](DataSourceRecordset), [DataSourceSQLStatement](DataSourceSQLStatement)
