@@ -2,7 +2,8 @@
 DataSourceObjectName
 
 ## Description:
-With this property you transfer the name of an object that contains the data to be displayed in the chart.
+With this property you pass the name of an object that contains the data to be displayed in the chart.
+
 You can transfer the name of a table or a query as the DataSourceObject.
 
 ## Default value:
