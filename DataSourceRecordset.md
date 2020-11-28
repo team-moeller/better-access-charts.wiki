@@ -13,4 +13,4 @@ Set rst = CurrentDb.OpenRecordset("Select * from tbl_DemoData order by pkid desc
 Set myChart.DataSourceRecordset = rst
 ```
 ## Related to:
-[DataSourceDataFieldName](DataSourceDataFieldName), [DataSourceObjectName](DataSourceObjectName), [DataSourceSQLStatement](DataSourceSQLStatement)
+[DataSourceDataFieldName](DataSourceDataFieldName), [DataSourceLabelFieldName](DataSourceLabelFieldName), [DataSourceObjectName](DataSourceObjectName), [DataSourceSQLStatement](DataSourceSQLStatement)
