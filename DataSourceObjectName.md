@@ -10,7 +10,9 @@ You can transfer the name of a table or a query as the DataSourceObject.
 
 ## Sample code:
 myChart.DataSourceObjectName = "tbl_DemoData"
+
 or
+
 myChart.DataSourceObjectName = "qry_DemoData"
 
 ## Related to:
