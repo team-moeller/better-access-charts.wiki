@@ -8,9 +8,9 @@ With this property you pass an open recordset that contains the data to be displ
 --
 
 ## Sample code:
+```vba
 Set rst = CurrentDb.OpenRecordset("Select * from tbl_DemoData order by pkid desc")
-
 Set myChart.DataSourceRecordset = rst
-
+```
 ## Related to:
 --
