@@ -13,4 +13,4 @@ myChart.DataSourceSQLStatement = "Select * from tbl_DemoData order by pkid desc"
 ```
 
 ## Related to:
-[DataSourceDataFieldName](DataSourceDataFieldName), [DataSourceObjectName](DataSourceObjectName), [DataSourceRecordset](DataSourceRecordset)
+[DataSourceDataFieldName](DataSourceDataFieldName), [DataSourceLabelFieldName](DataSourceLabelFieldName), [DataSourceObjectName](DataSourceObjectName), [DataSourceRecordset](DataSourceRecordset)
