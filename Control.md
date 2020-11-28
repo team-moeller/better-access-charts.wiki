@@ -12,4 +12,3 @@ Set myChart.Control = Me.ctlWebbrowser
 
 ## Related to:
 --
-
