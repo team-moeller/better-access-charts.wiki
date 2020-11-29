@@ -13,4 +13,4 @@ Set myChart.Control = Me.ctlWebbrowser
 ```
 
 ## Related to:
---
+[ShowTitle](ShowTitle), [TitleText](TitleText)
