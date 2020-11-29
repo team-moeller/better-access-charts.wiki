@@ -14,4 +14,8 @@ These two steps provide the essential functions for creating charts.
 This step is about adding simple enhancements to the chart. First it should be possible to add a title and a legend and specify its positions.
 
 # Level next
-In the further expansion stages, it will be a matter of gradually implementing further options to influence the appearance of the chart.
+In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
+* axis (x, y)
+* multiple datasets
+* second axis (x, y)
+* revise the integration of chart.js
