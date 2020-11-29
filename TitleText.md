@@ -2,7 +2,7 @@
 TitleText
 
 ## Description:
-In this property you pass a reference to the web browser control in which the chart is to be displayed.
+In this property you pass the text that is to be displayed as title.
 
 ## Default value:
 "My first Better Access Chart"
