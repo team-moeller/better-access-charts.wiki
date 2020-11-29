@@ -14,5 +14,5 @@ On this page I will post some useful links related to the web browser control an
   * https://www.chartjs.org/docs/latest/
 * Samples:
   * https://www.chartjs.org/samples/latest/
-* Youtube Video Einführung:
-  * https://www.youtube.com/watch?v=P4QY81Ym1rE
+* Youtube video introduction:
+  * https://www.youtube.com/watch?v=P4QY81Ym1rE (German content)
