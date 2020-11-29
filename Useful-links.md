@@ -11,7 +11,7 @@ On this page I will post some useful links related to the web browser control an
 * Homepage of Chart.js:
   * https://www.chartjs.org/
 * Official documentation:
-  * https://www.chartjs.org/docs/latest/
+  * [https://www.chartjs.org/docs/latest/](https://www.chartjs.org/docs/latest/)
 * Samples:
   * https://www.chartjs.org/samples/latest/
 * Youtube video introduction:
