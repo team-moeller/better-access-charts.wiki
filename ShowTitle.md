@@ -2,7 +2,7 @@
 ShowTitle
 
 ## Description:
-With this property you specify if a title is shown.
+With this property you can specify, if a title is shown.
 
 ## Default value:
 False
