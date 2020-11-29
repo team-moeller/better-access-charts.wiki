@@ -10,7 +10,7 @@ On this page I will post some useful links related to the web browser control an
 # Chart.js
 * Homepage of Chart.js:
   * https://www.chartjs.org/
-* Official docu:
+* Official documentation:
   * https://www.chartjs.org/docs/latest/
 * Samples:
   * https://www.chartjs.org/samples/latest/
