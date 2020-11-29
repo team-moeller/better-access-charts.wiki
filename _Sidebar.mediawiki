@@ -10,5 +10,8 @@
 *** [[datasourceobjectname|DataSourceObjectName]]
 *** [[datasourcerecordset|DataSourceRecordset]]
 *** [[datasourcesqlstatement|DataSourceSQLStatement]]
+*** [[ShowTitle|ShowTitle]]
+*** [[TitlePostition|TitlePostition]]
+*** [[TitleText|TitleText]]
 * [[useful-links|Useful links]]
 * [[prerequisites-to-get-started|Prerequisites]]
