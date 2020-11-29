@@ -9,7 +9,7 @@ In this property you pass a reference to the web browser control in which the ch
 
 ## Sample code:
 ```vba
-Set myChart.Control = Me.ctlWebbrowser
+myChart.ShowTitle = True
 ```
 
 ## Related to:
