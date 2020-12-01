@@ -18,6 +18,10 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataSourceSQLStatement](DataSourceSQLStatement)
 
+* [LegendPosition](legendposition)
+
+* [ShowLegend](showlegend)
+
 * [ShowTitle](ShowTitle)
 
 * [TitlePostition](TitlePostition)
