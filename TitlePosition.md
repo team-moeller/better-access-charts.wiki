@@ -1,5 +1,5 @@
 ## Property name:
-TitlePostition
+TitlePosition
 
 ## Description:
 With this property you specify the position of the title.
