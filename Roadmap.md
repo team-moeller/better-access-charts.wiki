@@ -11,11 +11,10 @@ This step is about enabling simple data binding. The project only makes sense if
 
 These two steps provide the essential functions for creating charts.
 # Level 2: Simple enhancements
-This step is about adding simple enhancements to the chart. First it should be possible to add a title and a legend and specify its positions.
+This step is about adding simple enhancements to the chart. First it should be possible to add a title and a legend and specify its positions. Some basic specifications of the axes would be helpful too.
 
 # Level next
 In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
-* axis (x, y)
 * multiple datasets
 * second axis (x, y)
 * revise the integration of chart.js
