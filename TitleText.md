@@ -13,4 +13,4 @@ myChart.TitleText = "I love Better Access Charts"
 ```
 
 ## Related to:
-[ShowTitle](ShowTitle), [TitlePostition](TitlePostition)
+[ShowTitle](ShowTitle), [TitlePosition](titleposition)
