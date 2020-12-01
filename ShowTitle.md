@@ -13,4 +13,4 @@ myChart.ShowTitle = True
 ```
 
 ## Related to:
-[TitlePostition](TitlePostition), [TitleText](TitleText)
+[TitlePosition](titleposition), [TitleText](TitleText)
