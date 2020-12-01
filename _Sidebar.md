@@ -10,6 +10,8 @@
     * [DataSourceObjectName](datasourceobjectname)
     * [DataSourceRecordset](datasourcerecordset)
     * [DataSourceSQLStatement](datasourcesqlstatement)
+    * [LegendPosition](legendposition)
+    * [ShowLegend](showlegend)
     * [ShowTitle](showtitle)
     * [TitlePostition](titlepostition)
     * [TitleText](titletext)
