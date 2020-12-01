@@ -13,7 +13,7 @@
     * [LegendPosition](legendposition)
     * [ShowLegend](showlegend)
     * [ShowTitle](showtitle)
-    * [TitlePostition](titlepostition)
+    * [TitlePosition](titleposition)
     * [TitleText](titletext)
 * [Useful links](useful-links)
 * [Prerequisites](prerequisites-to-get-started)
