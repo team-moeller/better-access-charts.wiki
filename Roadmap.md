@@ -1,6 +1,3 @@
-her we go
-[[_TOC_]]
-
 # Objectives of this document
 This document is intended to provide an overview of the further development. It's not about listing every single little feature. It's much more about conveying the big picture of the next steps.
 
