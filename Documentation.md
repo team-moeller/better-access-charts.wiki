@@ -24,14 +24,14 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ShowTitle](ShowTitle)
 
-* [ShowXAxes](ShowXAxes)
+* [ShowXAxis](ShowXAxis)
 
-* [ShowYAxes](ShowYAxes)
+* [ShowYAxis](ShowYAxis)
 
 * [TitlePosition](TitlePosition)
 
 * [TitleText](TitleText)
 
-* [XAxesLabelText](XAxesLabelText)
+* [XAxisLabelText](XAxisLabelText)
 
-* [YAxesLabelText](YAxesLabelText)
+* [YAxisLabelText](YAxisLabelText)
