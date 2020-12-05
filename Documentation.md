@@ -31,3 +31,7 @@ This page gives an overview of the documentation for Better Access Charts.
 * [TitlePosition](TitlePosition)
 
 * [TitleText](TitleText)
+
+* [XAxesLabelText](XAxesLabelText)
+
+* [YAxesLabelText](YAxesLabelText)
