@@ -1,7 +1,7 @@
-ShowYAxes
+ShowYAxis
 
 ## Description:
-With this property you can specify, if a y-axes is shown.
+With this property you can specify, if a y-axis is shown.
 
 ## Default value:
 The default value depends on the chart type:
@@ -10,8 +10,8 @@ The default value depends on the chart type:
 
 ## Sample code:
 ```vba
-myChart.ShowYAxes = True
+myChart.ShowYAxis = True
 ```
 
 ## Related to:
-[ShowXAxes](showxaxes), [XAxesLabelText](xaxeslabeltext), [YAxesLabelText](yaxeslabeltext)
+[ShowXAxis](showxaxis), [XAxisLabelText](xaxislabeltext), [YAxisLabelText](yaxislabeltext)
