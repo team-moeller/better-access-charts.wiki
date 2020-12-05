@@ -6,8 +6,8 @@ With this property you can specify, if a x-axes is shown.
 
 ## Default value:
 The default value depends on the chart type:
-Line, Bar, Bubble, Scatter: True
-Radar, Doughnut, Pie, PolarArea: False
+* Line, Bar, Bubble, Scatter: True
+* Radar, Doughnut, Pie, PolarArea: False
 
 ## Sample code:
 ```vba
