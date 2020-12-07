@@ -4,9 +4,15 @@ This page gives an overview of the documentation for Better Access Charts.
 * [DrawChart](DrawChart)
 
 ### Properties
-* [ChartType](ChartType)
+* [ChartJsCDN](chartjscdn)
 
-* [Control](Control)
+* [ChartJsPathFilename](chartjspathfilename)
+
+* [ChartJsSource](chartjssource)
+
+* [ChartType](charttype)
+
+* [Control](control)
 
 * [DataSourceDataFieldName](DataSourceDataFieldName)
 
