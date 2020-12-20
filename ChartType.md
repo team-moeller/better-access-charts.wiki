@@ -6,6 +6,7 @@ Here you can specify the chart type.
 The following values are available:
 * Line
 * Bar
+* HorizontalBar
 * Radar
 * Doughnut
 * Pie
