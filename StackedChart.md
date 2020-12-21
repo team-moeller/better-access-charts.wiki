@@ -2,7 +2,12 @@
 StackedChart
 
 ## Description:
-With this property you pass the url of the cdn of chart.js.
+With this property you control whether the datasets are displayed as stacked.
+
+Only available in the following chart types:
+* Line
+* Bar
+* HorizontalBar
 
 ## Default value:
 False
@@ -12,4 +17,4 @@ False
 myChart.StackedChart = True
 ```
 ## Related to:
-[ChartJsSource](ChartJsSource), [ChartJsPathFilename](ChartJsPathFilename)
+[ChartType](charttype)
