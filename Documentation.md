@@ -34,6 +34,8 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ShowYAxis](ShowYAxis)
 
+* [StackedChart](stackedchart)
+
 * [TitlePosition](TitlePosition)
 
 * [TitleText](TitleText)
