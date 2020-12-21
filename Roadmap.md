@@ -16,7 +16,6 @@ This step is about adding simple enhancements to the chart. First it should be p
 With multiple datasets it is possible to make comparisons between the data series. This is also the basis for stacked charts.
 # Level next
 In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
-* horizontal bar charts
 * fonts: family, size, color
 * second axis (x, y)
 * revise the integration of chart.js
