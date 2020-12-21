@@ -18,6 +18,7 @@
     * [ShowTitle](showtitle)
     * [ShowXAxis](showxaxis)
     * [ShowYAxis](showyaxis)
+    * [StackedChart](stackedchart)
     * [TitlePosition](titleposition)
     * [TitleText](titletext)
     * [XAxisLabelText](xaxislabeltext)
