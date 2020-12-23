@@ -22,3 +22,6 @@ On this page I will post some useful links related to the web browser control an
   * https://github.com/nagix/chartjs-plugin-colorschemes
   * https://nagix.github.io/chartjs-plugin-colorschemes/
   * https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html
+* Datalabels
+  * https://github.com/chartjs/chartjs-plugin-datalabels
+  * https://chartjs-plugin-datalabels.netlify.app/guide/
