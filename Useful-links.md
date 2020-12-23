@@ -16,3 +16,9 @@ On this page I will post some useful links related to the web browser control an
   * https://www.chartjs.org/samples/latest/
 * Youtube video introduction:
   * https://www.youtube.com/watch?v=P4QY81Ym1rE (German content)
+
+# Plug-Ins
+* Colorschemes
+  * https://github.com/nagix/chartjs-plugin-colorschemes
+  * https://nagix.github.io/chartjs-plugin-colorschemes/
+  * https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html
