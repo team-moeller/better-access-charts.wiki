@@ -18,6 +18,8 @@ On this page I will post some useful links related to the web browser control an
   * https://www.youtube.com/watch?v=P4QY81Ym1rE (German content)
 
 # Plug-Ins
+* Curated list of awesome things
+  * https://github.com/chartjs/awesome
 * Colorschemes
   * https://github.com/nagix/chartjs-plugin-colorschemes
   * https://nagix.github.io/chartjs-plugin-colorschemes/
