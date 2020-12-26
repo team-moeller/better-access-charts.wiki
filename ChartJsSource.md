@@ -17,7 +17,7 @@ CDN
 
 ## Sample code:
 ```vba
-myChart.ChartJsSource= chChartJsSource.CDN
+myChart.ChartJsSource= chScriptSource.CDN
 ```
 ## Related to:
 [ChartJsCDN](ChartJsCDN), [ChartJsPathFilename](ChartJsPathFilename)
