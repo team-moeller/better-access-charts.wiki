@@ -12,6 +12,8 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ChartType](charttype)
 
+* [colorschema](colorschema)
+
 * [ColorSchemaCDN](colorschemacdn)
 
 * [ColorSchemaPathFilename](colorschemapathfilename)
