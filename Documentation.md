@@ -12,6 +12,12 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ChartType](charttype)
 
+* [ColorSchemaCDN](colorschemacdn)
+
+* [ColorSchemaPathFilename](colorschemapathfilename)
+
+* [ColorSchemaSource](colorschemasource)
+
 * [Control](control)
 
 * [DataSourceDataFieldName](DataSourceDataFieldName)
