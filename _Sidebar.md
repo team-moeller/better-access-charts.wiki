@@ -7,6 +7,7 @@
     * [ChartJsPathFilename](chartjspathfilename)
     * [ChartJsSource](chartjssource)
     * [ChartType](charttype)
+    * [ColorSchema](colorschema)
     * [ColorSchemaCDN](colorschemacdn)
     * [ColorSchemaPathFilename](colorschemapathfilename)
     * [ColorSchemaSource](colorschemasource)
