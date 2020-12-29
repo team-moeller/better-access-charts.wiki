@@ -3,6 +3,7 @@
   * [Methods](documentation#methods)
     * [DrawChart](drawchart)
   * [Properties](documentation#properties)
+    * [AreaFilled](areafilled)
     * [ChartJsCDN](chartjscdn)
     * [ChartJsPathFilename](chartjspathfilename)
     * [ChartJsSource](chartjssource)
