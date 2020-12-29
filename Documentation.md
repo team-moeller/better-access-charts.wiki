@@ -4,6 +4,8 @@ This page gives an overview of the documentation for Better Access Charts.
 * [DrawChart](DrawChart)
 
 ### Properties
+* [AreaFilled](areafilled)
+
 * [ChartJsCDN](chartjscdn)
 
 * [ChartJsPathFilename](chartjspathfilename)
