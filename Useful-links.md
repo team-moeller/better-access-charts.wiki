@@ -27,3 +27,5 @@ On this page I will post some useful links related to the web browser control an
 * Datalabels
   * https://github.com/chartjs/chartjs-plugin-datalabels
   * https://chartjs-plugin-datalabels.netlify.app/guide/
+* Gauge
+  * https://github.com/haiiaaa/chartjs-gauge
