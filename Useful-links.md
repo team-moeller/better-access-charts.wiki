@@ -29,3 +29,5 @@ On this page I will post some useful links related to the web browser control an
   * https://chartjs-plugin-datalabels.netlify.app/guide/
 * Gauge
   * https://github.com/haiiaaa/chartjs-gauge
+* Styling options
+  * https://nagix.github.io/chartjs-plugin-style/
