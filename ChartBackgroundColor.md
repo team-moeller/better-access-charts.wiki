@@ -2,7 +2,7 @@
 ChartBackgroundColor
 
 ## Description:
-With this property you can specify the background color of the chart. By default, the background color is transparent.
+With this property you can specify the background color of the chart. By default, the background is transparent.
 
 You can specify the background color in four ways:
 * rgba-code: rgba(77,22,66,0.5)
