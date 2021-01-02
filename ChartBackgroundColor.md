@@ -8,7 +8,7 @@ You can specify the background color in four ways:
 * rgba-code: rgba(77,22,66,0.5)
 * rgb-code: rgb(128,255,73)
 * hex-code: #FF77A1
-* known color: green
+* color name: green
 
 ## Default value:
 {empty} which leads to transparent
