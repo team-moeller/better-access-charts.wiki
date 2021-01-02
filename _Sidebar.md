@@ -4,6 +4,7 @@
     * [DrawChart](drawchart)
   * [Properties](documentation#properties)
     * [AreaFilled](areafilled)
+    * [ChartBackgroundColor](chartbackgroundcolor)
     * [ChartJsCDN](chartjscdn)
     * [ChartJsPathFilename](chartjspathfilename)
     * [ChartJsSource](chartjssource)
