@@ -2,7 +2,7 @@
 DefaultFontColor
 
 ## Description:
-With this property you can specify the default font color.
+With this property you can specify the default font color. By default, the font color is black.
 
 You can specify the background color in four ways:
 * rgba-code: rgba(77,22,66,0.5)
@@ -11,7 +11,7 @@ You can specify the background color in four ways:
 * color name: green
 
 ## Default value:
-{empty}
+{empty}, which leads to black
 
 ## Sample code:
 ```vba
