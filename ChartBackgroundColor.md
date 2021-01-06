@@ -11,7 +11,7 @@ You can specify the background color in four ways:
 * color name: green
 
 ## Default value:
-{empty} which leads to transparent
+{empty}, which leads to transparent
 
 ## Sample code:
 ```vba
