@@ -36,6 +36,12 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataSourceSQLStatement](DataSourceSQLStatement)
 
+* [DefaultFontColor](defaultfontcolor)
+
+* [DefaultFontFamily](defaultfontfamily)
+
+* [DefaultFontSize](defaultfontsize)
+
 * [LegendPosition](legendposition)
 
 * [ShowLegend](showlegend)
