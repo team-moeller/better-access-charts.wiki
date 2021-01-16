@@ -1,1 +1,16 @@
+## Property name:
 YAxisBeginAtZero
+
+## Description:
+With this property you can specify if the y-axis starts with zero instead of the smalest value.
+
+## Default value:
+False
+
+## Sample code:
+```vba
+myChart.YAxisBeginAtZero= True
+```
+
+## Related to:
+[XAxisBeginAtZero](xaxisbeginatzero), [ShowYAxis](showyaxis), [YAxisLabelText](yaxislabeltext)
