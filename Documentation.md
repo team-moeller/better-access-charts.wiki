@@ -58,6 +58,10 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [TitleText](TitleText)
 
+* [XAxisBeginAtZero](xaxisbeginatzero)
+
 * [XAxisLabelText](XAxisLabelText)
+
+* [YAxisBeginAtZero](yaxisbeginatzero)
 
 * [YAxisLabelText](YAxisLabelText)
