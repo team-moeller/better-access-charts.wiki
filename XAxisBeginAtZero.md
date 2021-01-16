@@ -2,7 +2,7 @@
 XAxisBeginAtZero
 
 ## Description:
-With this property you can specify if the x-axis starts with zero instead of the smalest value.
+With this property you can specify if the x-axis starts with zero instead of the smallest value.
 
 ## Default value:
 False
