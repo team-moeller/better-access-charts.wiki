@@ -2,7 +2,7 @@
 YAxisTicksMin
 
 ## Description:
-In this property you pass the maximum value for the ticks of the y-axis.
+In this property you pass the minimum value for the ticks of the y-axis. This can be a number, a date or the name of a category.
 
 ## Default value:
 --
