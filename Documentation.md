@@ -62,6 +62,14 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [XAxisLabelText](XAxisLabelText)
 
+* [XAxisTicksMax](xaxisticksmax)
+
+* [XAxisTicksMin](xaxisticksmin)
+
 * [YAxisBeginAtZero](yaxisbeginatzero)
 
 * [YAxisLabelText](YAxisLabelText)
+
+* [YAxisTicksMax](yaxisticksmax)
+
+* [YAxisTicksMin](yaxisticksmin)
