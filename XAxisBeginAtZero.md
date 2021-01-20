@@ -13,4 +13,4 @@ myChart.XAxisBeginAtZero= True
 ```
 
 ## Related to:
-[YAxisBeginAtZero](yaxisbeginatzero), [ShowXAxis](showxaxis), [XAxisLabelText](xaxislabeltext)
+[YAxisBeginAtZero](yaxisbeginatzero), [ShowXAxis](showxaxis), [XAxisTicksMin](xaxisticksmin), [XAxisTicksMax](xaxisticksmax)
