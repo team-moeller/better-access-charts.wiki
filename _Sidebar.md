@@ -37,6 +37,6 @@
     * [YAxisBeginAtZero](yaxisbeginatzero)
     * [YAxisLabelText](yaxislabeltext)
     * [YAxisTicksMax](yaxisticksmax)
-    * [YAxisTicksMin](Yyaxisticksmin)
+    * [YAxisTicksMin](yaxisticksmin)
 * [Useful links](useful-links)
 * [Prerequisites](prerequisites-to-get-started)
