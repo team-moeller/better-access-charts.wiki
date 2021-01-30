@@ -44,6 +44,8 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [LegendPosition](legendposition)
 
+* [ShowDownloadLink](showdownloadlink)
+
 * [ShowLegend](showlegend)
 
 * [ShowTitle](ShowTitle)
