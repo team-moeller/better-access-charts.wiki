@@ -2,7 +2,7 @@
 ShowDownloadLink
 
 ## Description:
-With this property you can specify, if a link to download the actual state of the chart as a picture is shown.
+With this property you can specify, if a link is shown to download the actual state of the chart as a picture.
 
 ## Default value:
 False
