@@ -2,7 +2,7 @@
 ShowLegend
 
 ## Description:
-With this property you can specify, if a legnd is shown.
+With this property you can specify, if a legend is shown.
 
 ## Default value:
 False
