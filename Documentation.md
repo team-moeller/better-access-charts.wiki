@@ -26,6 +26,12 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [Control](control)
 
+* [DataLabelCDN](datalabelcdn)
+
+* [DataLabelPathFilename](datalabelpathfilename)
+
+* [DataLabelSource](datalabelsource)
+
 * [DataSourceDataFieldName](DataSourceDataFieldName)
 
 * [DataSourceLabelFieldName](DataSourceLabelFieldName)
