@@ -50,6 +50,8 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [LegendPosition](legendposition)
 
+* [ShowDataLabel](showdatalabel)
+
 * [ShowDownloadLink](showdownloadlink)
 
 * [ShowLegend](showlegend)
