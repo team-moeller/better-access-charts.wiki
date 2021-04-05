@@ -26,6 +26,7 @@
     * [DefaultFontFamily](defaultfontfamily)
     * [DefaultFontSize](defaultfontsize)
     * [LegendPosition](legendposition)
+    * [ShowDataLabel](showdatalabel)
     * [ShowDownloadLink](showdownloadlink)
     * [ShowLegend](showlegend)
     * [ShowTitle](showtitle)
