@@ -14,6 +14,7 @@
     * [ColorSchemaPathFilename](colorschemapathfilename)
     * [ColorSchemaSource](colorschemasource)
     * [Control](control)
+    * [DataLabelAnchor](datalabelanchor)
     * [DataLabelCDN](datalabelcdn)
     * [DataLabelPathFilename](datalabelpathfilename)
     * [DataLabelSource](datalabelsource)
