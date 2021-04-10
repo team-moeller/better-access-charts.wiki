@@ -9,9 +9,7 @@ Possible values are:
 * anCenter
 * anEnd
 
-When you choose "CDN" then the url in the property [ChartJsCDN](ChartJsCDN) is inserted to the html file.
-
-When you choose "LocalFile" then the path and file name in the property [ChartJsPathFilename](ChartJsPathFilename) is inserted to the html file.
+The values are described in the official documentation: [Anchoring](https://chartjs-plugin-datalabels.netlify.app/guide/positioning.html#anchoring)
 
 ## Default value:
 --
