@@ -30,6 +30,8 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataLabelCDN](datalabelcdn)
 
+* [DataLabelFontColor](datalabelfontcolor)
+
 * [DataLabelPathFilename](datalabelpathfilename)
 
 * [DataLabelSource](datalabelsource)
