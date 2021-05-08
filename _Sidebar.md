@@ -17,6 +17,7 @@
     * [DataLabelAnchor](datalabelanchor)
     * [DataLabelCDN](datalabelcdn)
     * [DataLabelFontColor](datalabelfontcolor)
+    * [DataLabelFontSize](datalabelfontsize)
     * [DataLabelPathFilename](datalabelpathfilename)
     * [DataLabelSource](datalabelsource)
     * [DataSourceDataFieldName](datasourcedatafieldname)
