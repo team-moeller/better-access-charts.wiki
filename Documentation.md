@@ -32,6 +32,8 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataLabelFontColor](datalabelfontcolor)
 
+* [DataLabelFontFamily](datalabelfontfamily)
+
 * [DataLabelFontSize](datalabelfontsize)
 
 * [DataLabelPathFilename](datalabelpathfilename)
