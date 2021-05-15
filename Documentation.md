@@ -56,6 +56,10 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DefaultFontSize](defaultfontsize)
 
+* [DataLabelFontIsBold](datalabelfontisbold)
+
+* [DataLabelFontIsItalic](datalabelfontisitalic)
+
 * [LegendPosition](legendposition)
 
 * [ShowDataLabel](showdatalabel)
