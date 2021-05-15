@@ -19,6 +19,8 @@
     * [DataLabelFontColor](datalabelfontcolor)
     * [DataLabelFontFamily](datalabelfontfamily)
     * [DataLabelFontSize](datalabelfontsize)
+    * [DataLabelFontIsBold](datalabelfontisbold)
+    * [DataLabelFontIsItalic](datalabelfontisitalic)
     * [DataLabelPathFilename](datalabelpathfilename)
     * [DataLabelSource](datalabelsource)
     * [DataSourceDataFieldName](datasourcedatafieldname)
