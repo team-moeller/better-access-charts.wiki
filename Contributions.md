@@ -1,0 +1,1 @@
+We love to see contributions to this project. The fact, that we have an Access database in play, makes it necessary to publish some rules to make it easier to merge the contributions.
