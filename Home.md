@@ -11,3 +11,6 @@ Some [useful links](wiki/useful-links) to learn more about chart.js or the webbr
 
 ## ⚙ [Prerequisits](wiki/Prerequisites-to-get-started)
 Learn more about [prerequisits to get started](wiki/Prerequisites-to-get-started).
+
+## [Contributions](contributions)
+Some informations if you want to contribute to this project.
