@@ -8,7 +8,7 @@ Quite simply: We leave the Access database unchanged and only check in the code 
 
 The `PrepareAndExportModules` function is used to save the modules as text files. This ensures that all standard and class modules are exported as text files. The files are saved in a folder named "Modules" in the directory of your database.
 
-You are now checking in these text files into GitHub. I can than merge your pull request. Afterwards I use the `ImportModules` function to import the modules into the database with. I then check in the database.
+You are now checking in these text files into GitHub. I can than merge your pull request. Afterwards I use the `ImportModules` function to import the modules into the database. I then check in the database to GitHub.
 
 In this way I can easily integrate your contributions.
 
