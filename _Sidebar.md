@@ -52,4 +52,4 @@
     * [YAxisTicksMin](yaxisticksmin)
 * [Useful links](useful-links)
 * [Prerequisites](prerequisites-to-get-started)
-* [Contribution](contribution)
+* [Contributions](contributions)
