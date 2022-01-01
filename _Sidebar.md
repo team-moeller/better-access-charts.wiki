@@ -32,7 +32,6 @@
     * [DefaultFontFamily](defaultfontfamily)
     * [DefaultFontSize](defaultfontsize)
     * [LegendPosition](legendposition)
-    * [SaveHtmlFileForDebugging](savehtmlfilefordebugging)
     * [ShowDataLabel](showdatalabel)
     * [ShowDownloadLink](showdownloadlink)
     * [ShowLegend](showlegend)
