@@ -14,7 +14,7 @@ posTop
 
 ## Sample code:
 ```vba
-myChart.TitlePostition = posTop
+myChart.TitlePosition = posTop
 ```
 
 ## Related to:
