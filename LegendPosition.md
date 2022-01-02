@@ -1,5 +1,5 @@
 ## Property name:
-LegendPostition
+LegendPosition
 
 ## Description:
 With this property you specify the position of the legend.
@@ -14,7 +14,7 @@ posTop
 
 ## Sample code:
 ```vba
-myChart.LegendPostition = posTop
+myChart.LegendPosition = posTop
 ```
 
 ## Related to:
