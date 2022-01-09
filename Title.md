@@ -34,34 +34,29 @@ posTop
 
 ### Sample code:
 ```vba
-myChart.TitlePosition = posTop
+myChart.Title.Position
 ```
 
 ### Related to:
-[Show](show), [Text](text)
+[Show](#show), [Text](#text)
 
-## Orderxxxxxxxxxxxxxxxxxxxxx
+## Show
 
 ### Description:
-With this property you can control the sort order of the columns.
-
-### Possible values:
-- key_a_to_z
-- value_a_to_z
-- value_z_to_a
+With this property you can specify if a title is shown.
 
 ### Default value:
-key_a_to_z
+False
 
 ### Sample code:
 ```vba
-myPivot.Columns.Order = key_a_to_z
+myChart.Title.Show = True
 ```
 
 ### Related to:
-[Rows.Order](rows#order)
+[Position](#position), [Text](#text)
 
-## ShowTotals
+## xxxxxxxxxxxxxxxxxxxxxxxxShowTotals
 
 ### Description:
 With this property you can control whether the totals for the columns are shown in the pivot table or not.
