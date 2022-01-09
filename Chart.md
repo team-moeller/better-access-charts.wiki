@@ -14,11 +14,14 @@ This class contains methods and properties corresponding to the chart.
 * [Title](title)
 
 ## Methods
-* none
+* [DrawChart](#drawchart)
 
 ## Properties
-* [Anchor](#anchor)
-* [Show](#show)
+* [AreaFilled](#areafilled)
+* [ChartBackgroundColor](#chartbackgroundcolor)
+* [ChartType](charttype)
+* [Control](control)
+* [ShowDownloadLink](showdownloadlink)
 <br>
 
 ## Detailed description
@@ -26,24 +29,112 @@ The following sections contain a detailed description of the methods and propert
 <br>
 <br>
 
-## Anchor
+## AreaFilled
 
 ### Description:
-With this property you can specify where the chart.js file is located.
+With this property you can specify, if the area under a line chart or in a radar chart is filled.
 
-### Possible values:
-* anStart
-* anCenter
-* anEnd
+### Default value:
+False
 
-The values are described in the official documentation: [Anchoring](https://chartjs-plugin-datalabels.netlify.app/guide/positioning.html#anchoring)
+### Sample code:
+```vba
+myChart.AreaFilled = True
+```
+
+### Related to:
+--
+
+## ChartBackgroundColor
+
+### Description:
+With this property you can specify the background color of the chart. By default, the background is transparent.
+
+You can specify the background color in four ways:
+* rgba-code: rgba(77,22,66,0.5)
+* rgb-code: rgb(128,255,73)
+* hex-code: #FF77A1
+* color name: green
+
+### Default value:
+{empty}, which leads to transparent
+
+### Sample code:
+```vba
+myChart.Chart.ChartBackgroundColor = "rgb(255,123,147)"
+```
+
+### Related to:
+--
+
+## ChartType
+
+### Description:
+Here you can specify the chart type.
+The following values are available:
+* Line
+* Bar
+* HorizontalBar
+* Radar
+* Doughnut
+* Pie
+* PolarArea
+* Bubble
+* Scatter
+
+### Default value:
+BarChart
+
+### Sample code:
+```vba
+myChart.Chart.ChartType= chChartType.Line
+```
+
+### Related to:
+--
+
+## Control
+
+### Description:
+In this property you pass a reference to the web browser control in which the chart is to be displayed.
 
 ### Default value:
 --
 
 ### Sample code:
 ```vba
-myChart.Chart.DataLabels.Anchor= chDataLabelAnchor.anEnd
+Set myChart.Chart.Control = Me.ctlWebbrowser
 ```
+
 ### Related to:
-[Show](#show)
+--
+
+## DrawChart
+
+### Description:
+Calling this method draws the chart and displays it in the web browser control.
+
+### Sample code:
+```vba
+myChart.Chart.DrawChart
+```
+
+### Related to:
+--
+
+
+## ShowDownloadLink
+
+### Description:
+With this property you can specify, if a link is shown to download the actual state of the chart as a picture.
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myChart.Chart.ShowDownloadLink = True
+```
+
+### Related to:
+--
