@@ -8,12 +8,6 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ChartBackgroundColor](chartbackgroundcolor)
 
-* [ChartJsCDN](chartjscdn)
-
-* [ChartJsPathFilename](chartjspathfilename)
-
-* [ChartJsSource](chartjssource)
-
 * [ChartType](charttype)
 
 * [ColorSchema](colorschema)
