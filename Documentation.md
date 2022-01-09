@@ -12,12 +12,6 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ColorSchema](colorschema)
 
-* [ColorSchemaCDN](colorschemacdn)
-
-* [ColorSchemaPathFilename](colorschemapathfilename)
-
-* [ColorSchemaSource](colorschemasource)
-
 * [Control](control)
 
 * [DataLabelAnchor](datalabelanchor)
