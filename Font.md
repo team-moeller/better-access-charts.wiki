@@ -21,7 +21,7 @@ The following sections contain a detailed description of the methods and propert
 <br>
 
 ## Property name:
-DataLabelFontColor
+Color
 
 ### Description:
 With this property you can specify the font color. By default, the font color is black.
