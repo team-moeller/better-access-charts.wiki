@@ -56,18 +56,18 @@ myChart.Title.Show = True
 ### Related to:
 [Position](#position), [Text](#text)
 
-## xxxxxxxxxxxxxxxxxxxxxxxxShowTotals
+## Text
 
 ### Description:
-With this property you can control whether the totals for the columns are shown in the pivot table or not.
+In this property you pass the text that is to be displayed as title.
 
 ### Default value:
-True
+"My first Better Access Chart"
 
 ### Sample code:
 ```vba
-myPivot.Columns.ShowTotals = True
+myChart.Title.Text = "I love Better Access Charts"
 ```
 
 ### Related to:
-[Rows.ShowTotals](rows#showtotals)
+[Show](#show), [Position](#position)
