@@ -10,8 +10,6 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ChartType](charttype)
 
-* [ColorSchema](colorschema)
-
 * [Control](control)
 
 * [ShowDownloadLink](showdownloadlink)
