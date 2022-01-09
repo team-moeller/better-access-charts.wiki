@@ -8,9 +8,11 @@ This class contains methods and properties corresponding to the X- and the YAxis
 * none
 
 ## Properties
-* [Position](#position)
+* [BeginAtZero](#beginatzero)
+* [LabelText](#labeltext)
 * [Show](#show)
-* [Text](#text)
+* [TicksMax](#ticksmax)
+* [TicksMin](#ticksmin)
 <br>
 
 ## Detailed description
