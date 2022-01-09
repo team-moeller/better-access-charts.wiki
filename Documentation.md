@@ -26,16 +26,6 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataSourceSQLStatement](DataSourceSQLStatement)
 
-* [DefaultFontColor](defaultfontcolor)
-
-* [DefaultFontFamily](defaultfontfamily)
-
-* [DefaultFontSize](defaultfontsize)
-
-* [DataLabelFontIsBold](datalabelfontisbold)
-
-* [DataLabelFontIsItalic](datalabelfontisitalic)
-
 * [ShowDataLabel](showdatalabel)
 
 * [ShowDownloadLink](showdownloadlink)
