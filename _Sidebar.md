@@ -16,8 +16,6 @@
       * [ChartJs](chartjs)
       * [Plugin_ColorSchemes](plugin_colorschemes)
       * [Plugin_DataLabels](plugin_datalabels)
-  * [Properties](documentation#properties)
-    * [StackedChart](stackedchart)
 * [Useful links](useful-links)
 * [Prerequisites](prerequisites-to-get-started)
 * [Contributions](contributions)
