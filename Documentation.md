@@ -16,17 +16,11 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataLabelAnchor](datalabelanchor)
 
-* [DataLabelCDN](datalabelcdn)
-
 * [DataLabelFontColor](datalabelfontcolor)
 
 * [DataLabelFontFamily](datalabelfontfamily)
 
 * [DataLabelFontSize](datalabelfontsize)
-
-* [DataLabelPathFilename](datalabelpathfilename)
-
-* [DataLabelSource](datalabelsource)
 
 * [DataSourceDataFieldName](DataSourceDataFieldName)
 
