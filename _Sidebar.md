@@ -17,8 +17,6 @@
       * [Plugin_ColorSchemes](plugin_colorschemes)
       * [Plugin_DataLabels](plugin_datalabels)
   * [Properties](documentation#properties)
-    * [ShowXAxis](showxaxis)
-    * [ShowYAxis](showyaxis)
     * [StackedChart](stackedchart)
     * [XAxisBeginAtZero](xaxisbeginatzero)
     * [XAxisLabelText](xaxislabeltext)
