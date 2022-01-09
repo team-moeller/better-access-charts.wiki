@@ -55,5 +55,5 @@ False
 myChart.Chart.DataLabels.Show = True
 ```
 
-## Related to:
+### Related to:
 [Anchor](#anchor)
