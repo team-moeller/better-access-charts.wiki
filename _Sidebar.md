@@ -22,7 +22,6 @@
     * [AreaFilled](areafilled)
     * [ChartBackgroundColor](chartbackgroundcolor)
     * [ChartType](charttype)
-    * [ColorSchema](colorschema)
     * [Control](control)
     * [ShowDownloadLink](showdownloadlink)
     * [ShowXAxis](showxaxis)
