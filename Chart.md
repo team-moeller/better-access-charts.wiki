@@ -23,7 +23,7 @@ This class contains methods and properties corresponding to the chart.
 * [ChartType](#charttype)
 * [Control](#control)
 * [ShowDownloadLink](#showdownloadlink)
-* [StackedChart](stackedchart)
+* [StackedChart](#stackedchart)
 <br>
 
 ## Detailed description
