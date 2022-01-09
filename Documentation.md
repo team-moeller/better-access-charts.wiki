@@ -42,13 +42,9 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataLabelFontIsItalic](datalabelfontisitalic)
 
-* [LegendPosition](legendposition)
-
 * [ShowDataLabel](showdatalabel)
 
 * [ShowDownloadLink](showdownloadlink)
-
-* [ShowLegend](showlegend)
 
 * [ShowXAxis](ShowXAxis)
 
