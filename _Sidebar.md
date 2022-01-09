@@ -24,8 +24,6 @@
     * [ChartType](charttype)
     * [ColorSchema](colorschema)
     * [Control](control)
-    * [DataLabelAnchor](datalabelanchor)
-    * [ShowDataLabel](showdatalabel)
     * [ShowDownloadLink](showdownloadlink)
     * [ShowXAxis](showxaxis)
     * [ShowYAxis](showyaxis)
