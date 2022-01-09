@@ -20,8 +20,7 @@ The following sections contain a detailed description of the methods and propert
 <br>
 <br>
 
-## Property name:
-Color
+## Color
 
 ### Description:
 With this property you can specify the font color. By default, the font color is black.
@@ -43,8 +42,7 @@ myChart.Chart.DataLabels.Font.Color = "red"
 ### Related to:
 [Family](#family), [Size](#size)
 
-## Property name:
-Family
+## Family
 
 ### Description:
 With this property you can specify the font family. By default, the font family is "Arial".
@@ -60,8 +58,7 @@ myChart.DataLabels.Font.Family = "Calibri"
 ### Related to:
 [Color](#color), [Size](#size)
 
-## Property name:
-IsBold
+## IsBold
 
 ### Description:
 With this property you can specify if the font is bold. By default, it is false.
@@ -77,8 +74,7 @@ myChart.DataLabels.Font.IsBold = True
 ### Related to:
 [Family](#family), [Color](#color)
 
-## Property name:
-IsItalic
+## IsItalic
 
 ## Description:
 With this property you can specify if the font is italic. By default, it is false.
@@ -94,8 +90,7 @@ myChart.DataLabels.Font.IsItalic = True
 ## Related to:
 [Family](#family), [Color](#color)
 
-## Property name:
-Size
+## Size
 
 ### Description:
 With this property you can specify the font size of the data label. By default, the font size is 12.
