@@ -11,5 +11,5 @@ BAC
   * [Helper](helper)<br>
     (Some helper functions)
 
-  * [Scripts](sripts)<br>
+  * [Scripts](scripts)<br>
     (Container for scripts references and their properties)
