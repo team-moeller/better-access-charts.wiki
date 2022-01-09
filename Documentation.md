@@ -4,16 +4,6 @@ This page gives an overview of the documentation for Better Access Charts.
 * [DrawChart](DrawChart)
 
 ### Properties
-* [AreaFilled](areafilled)
-
-* [ChartBackgroundColor](chartbackgroundcolor)
-
-* [ChartType](charttype)
-
-* [Control](control)
-
-* [ShowDownloadLink](showdownloadlink)
-
 * [ShowXAxis](ShowXAxis)
 
 * [ShowYAxis](ShowYAxis)
