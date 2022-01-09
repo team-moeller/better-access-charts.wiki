@@ -2,7 +2,6 @@ This page gives an overview of the documentation for Better Access Charts.
 
   * [BetterAccessCharts](betteraccesscharts)
     * [Chart](chart)
-      * [Axis](axis)
       * [ColorSchema](colorschema)
       * [DataLabels](datalabels)
         * [Font](font)
@@ -11,6 +10,8 @@ This page gives an overview of the documentation for Better Access Charts.
         * [Font](font)
       * [Legend](legend)
       * [Title](title)
+      * [XAxis](axis)
+      * [YAxis](axis)
     * [Helper](helper)
     * [Scripts](scripts)
       * [ChartJs](chartjs)
