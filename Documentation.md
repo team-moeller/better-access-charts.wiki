@@ -50,17 +50,11 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [ShowLegend](showlegend)
 
-* [ShowTitle](ShowTitle)
-
 * [ShowXAxis](ShowXAxis)
 
 * [ShowYAxis](ShowYAxis)
 
 * [StackedChart](stackedchart)
-
-* [TitlePosition](TitlePosition)
-
-* [TitleText](TitleText)
 
 * [XAxisBeginAtZero](xaxisbeginatzero)
 
