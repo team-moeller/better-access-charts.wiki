@@ -16,8 +16,6 @@
       * [ChartJs](chartjs)
       * [Plugin_ColorSchemes](plugin_colorschemes)
       * [Plugin_DataLabels](plugin_datalabels)
-  * [Methods](documentation#methods)
-    * [DrawChart](drawchart)
   * [Properties](documentation#properties)
     * [ShowXAxis](showxaxis)
     * [ShowYAxis](showyaxis)
