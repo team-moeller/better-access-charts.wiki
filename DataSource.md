@@ -84,15 +84,15 @@ myChart.Chart.DataSource.ObjectName = "qry_DemoData"
 ### Description:
 With this property you pass an open recordset that contains the data to be displayed in the chart.
 
-## Default value:
+### Default value:
 --
 
-## Sample code:
+### Sample code:
 ```vba
 Set rst = CurrentDb.OpenRecordset("Select * from tbl_DemoData order by pkid desc")
 Set myChart.Chart.DataSource.Recordset = rst
 ```
-## Related to:
+### Related to:
 [DataFieldNames](#DataFieldNames), [LabelFieldName](LabelFieldName), [ObjectName](#ObjectName), [SQLStatement](#SQLStatement)
 
 ## SQLStatement
