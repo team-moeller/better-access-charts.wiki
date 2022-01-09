@@ -2,7 +2,7 @@
 Plugin_ColorSchemes
 
 ## Purpose / Description
-This class contains the properties related to the chart.js plugin colorschemes script.
+This class contains the properties related to the chart.js colorschemes plugin script.
 
 ## Methods
 * [SavePluginToDisk](#saveplugintodisk)
@@ -52,7 +52,7 @@ BAC.Scripts.Plugin_ColorSchemes.CDN = "https://cdn.jsdelivr.net/npm/chartjs-plug
 With this property you pass the path to the colorschemes plugin.
 
 ### Default value:
-CurrentProject.Path & "\chartjs-plugin-colorschemes.min.js""
+CurrentProject.Path & "\chartjs-plugin-colorschemes.min.js"
 
 ### Sample code:
 ```vba
