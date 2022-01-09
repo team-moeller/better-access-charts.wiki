@@ -9,7 +9,7 @@ This class contains methods and properties corresponding to the chart.
 * [ColorSchema](colorschema)
 * [DataLabels](datalabels)
 * [DataSource](datasource)
-* [Defauls](defauls)
+* [Defaults](defaults)
 * [Legend](legend)
 * [Title](title)
 
