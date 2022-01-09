@@ -16,16 +16,6 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [DataLabelAnchor](datalabelanchor)
 
-* [DataSourceDataFieldName](DataSourceDataFieldName)
-
-* [DataSourceLabelFieldName](DataSourceLabelFieldName)
-
-* [DataSourceObjectName](DataSourceObjectName)
-
-* [DataSourceRecordset](DataSourceRecordset)
-
-* [DataSourceSQLStatement](DataSourceSQLStatement)
-
 * [ShowDataLabel](showdatalabel)
 
 * [ShowDownloadLink](showdownloadlink)
