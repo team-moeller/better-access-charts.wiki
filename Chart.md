@@ -23,6 +23,7 @@ This class contains methods and properties corresponding to the chart.
 * [ChartType](#charttype)
 * [Control](#control)
 * [ShowDownloadLink](#showdownloadlink)
+* [StackedChart](stackedchart)
 <br>
 
 ## Detailed description
@@ -139,3 +140,23 @@ myChart.Chart.ShowDownloadLink = True
 
 ### Related to:
 --
+
+## StackedChart
+
+### Description:
+With this property you control whether the datasets are displayed as stacked.
+
+Only available in the following chart types:
+* Line
+* Bar
+* HorizontalBar
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myChart.StackedChart = True
+```
+### Related to:
+[ChartType](#charttype)
