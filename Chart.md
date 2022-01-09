@@ -19,9 +19,9 @@ This class contains methods and properties corresponding to the chart.
 ## Properties
 * [AreaFilled](#areafilled)
 * [ChartBackgroundColor](#chartbackgroundcolor)
-* [ChartType](charttype)
-* [Control](control)
-* [ShowDownloadLink](showdownloadlink)
+* [ChartType](#charttype)
+* [Control](#control)
+* [ShowDownloadLink](#showdownloadlink)
 <br>
 
 ## Detailed description
