@@ -23,7 +23,7 @@ The following sections contain a detailed description of the methods and propert
 ### Description:
 With this property you specify the position of the title.
 
-###Possible values:
+### Possible values:
 * posTop
 * posLeft
 * posBottom
