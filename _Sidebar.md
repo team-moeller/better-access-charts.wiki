@@ -1,5 +1,6 @@
 * [Roadmap](roadmap)
 * [Documentation](documentation)
+  * [BetterAccessCharts](betteraccesscharts)
   * [Methods](documentation#methods)
     * [DrawChart](drawchart)
   * [Properties](documentation#properties)
