@@ -14,10 +14,6 @@ This page gives an overview of the documentation for Better Access Charts.
 
 * [Control](control)
 
-* [DataLabelAnchor](datalabelanchor)
-
-* [ShowDataLabel](showdatalabel)
-
 * [ShowDownloadLink](showdownloadlink)
 
 * [ShowXAxis](ShowXAxis)
