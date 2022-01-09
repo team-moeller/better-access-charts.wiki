@@ -64,7 +64,7 @@ BAC.Scripts.Plugin_DataLabels.PathFilename = CurrentProject.Path & "\chartjs-plu
 ## Source
 
 ### Description:
-With this property you can specify where the datalabels plugin file is located.
+With this property you can specify where the file for the datalabels plug-in is located.
 
 Possible values are:
 * CDN
