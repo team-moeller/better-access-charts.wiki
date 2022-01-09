@@ -5,13 +5,14 @@ Chart
 This class contains methods and properties corresponding to the chart.
 
 ## Sub-Classes
-* [Axis](axis)
 * [ColorSchema](colorschema)
 * [DataLabels](datalabels)
 * [DataSource](datasource)
 * [Defaults](defaults)
 * [Legend](legend)
 * [Title](title)
+* [XAxis](axis)
+* [YAxis](axis)
 
 ## Methods
 * [DrawChart](#drawchart)
