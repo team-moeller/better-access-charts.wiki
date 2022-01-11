@@ -11,5 +11,5 @@ You will find the latest release here on GitHub: https://github.com/chartjs/Char
 (Since version 0.95.08 chart.js is loaded from a CDN.)
 
 ### 3. Feature Browser Emulation
-Normally (since version 0.94.05) it should not be necessary to set the feature browser emulation in the registry. This applies at least to the current Access version. For previous versions and in some exceptional situations it may be necessary to set the corresponding value in the registry.  
+Normally (since version 0.94.05) it should not be necessary to set the feature browser emulation in the registry. This applies at least to the current Access version. In some edge cases it may be necessary to set the corresponding value in the registry.  
 You will find a good explanation on this topic and instructions on what to do specifically on this page by Daniel Pineault: https://www.devhut.net/2019/10/18/everything-you-never-wanted-to-know-about-the-access-webbrowser-control/#Emulation
