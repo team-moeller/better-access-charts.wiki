@@ -93,7 +93,7 @@ myChart.DataLabels.Font.IsItalic = True
 ## Size
 
 ### Description:
-With this property you can specify the font size of the data label. By default, the font size is 12.
+With this property you can specify the font size. By default, the font size is 12.
 
 ### Default value:
 {empty}, which leads to 12
