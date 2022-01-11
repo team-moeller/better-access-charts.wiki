@@ -84,7 +84,7 @@ myChart.Chart.DataSource.ObjectName = "qry_DemoData"
 ### Description:
 With this property you pass an open recordset that contains the data to be displayed in the chart.
 
-Recordsets of the type "dao" and "adodb" are accepted.
+Recordsets of the type `dao` and `adodb` are accepted.
 
 ### Default value:
 --
