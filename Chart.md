@@ -19,6 +19,7 @@ This class contains methods and properties corresponding to the chart.
 
 ## Properties
 * [AreaFilled](#areafilled)
+* [AspectRatio](#aspectratio)
 * [ChartBackgroundColor](#chartbackgroundcolor)
 * [ChartType](#charttype)
 * [Control](#control)
@@ -42,6 +43,22 @@ False
 ### Sample code:
 ```vba
 myChart.AreaFilled = True
+```
+
+### Related to:
+--
+
+## AspectRatio
+
+### Description:
+With this property you can control the aspect ratio of the chart.
+
+### Default value:
+2
+
+### Sample code:
+```vba
+myChart.AspectRatio = 2
 ```
 
 ### Related to:
