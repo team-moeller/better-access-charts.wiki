@@ -16,6 +16,7 @@ This class contains methods and properties corresponding to the chart.
 
 ## Methods
 * [DrawChart](#drawchart)
+* [Init](#init)
 
 ## Properties
 * [AreaFilled](#areafilled)
@@ -141,6 +142,26 @@ myChart.Chart.DrawChart
 ### Related to:
 --
 
+## Init
+
+### Description:
+Calling this method draws the chart and displays it in the web browser control.
+
+### Parameters
+* TheControl
+* ChartType
+* DataSourceType
+* DataSource
+* DataFieldNames
+* LabelFieldName
+
+### Sample code:
+```vba
+myChart.Chart.Init(Me.ctlWebBrowser)
+```
+
+### Related to:
+--
 
 ## ShowDownloadLink
 
