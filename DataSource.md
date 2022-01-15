@@ -48,8 +48,8 @@ Calling this method, you can init the data source with some optional parameters.
 
 ### Parameters
 * DataSourceType :: Type of data source
-* DataSource  :: data source object
-* [DataFieldNames](#datafieldnames)  :: list of fieldnames containing the data
+* DataSource  :: Data source object
+* [DataFieldNames](#datafieldnames)  :: List of fieldnames containing the data
 * [LabelFieldName](#labelfieldname)  :: Fieldname containing the label information
 
 ### Default value:
