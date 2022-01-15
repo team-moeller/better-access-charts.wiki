@@ -47,10 +47,10 @@ myChart.Chart.DataSource.DataFieldNames = Array("Dataset1", "Dataset2", "Dataset
 In this property you pass the name(s) of the field(s) that contains the data to be displayed.
 
 ### Parameters
-* DataSourceType :: x
-* DataSource  :: x
-* [DataFieldNames](#datafieldnames)  :: x
-* [LabelFieldName](#labelfieldname)  :: x
+* DataSourceType :: Type of data source
+* DataSource  :: data source object
+* [DataFieldNames](#datafieldnames)  :: list of fieldnames containing the data
+* [LabelFieldName](#labelfieldname)  :: Fieldname containing the label information
 
 ### Default value:
 --
