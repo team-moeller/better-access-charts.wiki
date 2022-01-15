@@ -148,8 +148,8 @@ myChart.Chart.DrawChart
 Calling this method, you can init the chart with some optional parameters. 
 
 ### Parameters
-* TheControl :: Reference to the webbrowser-Control
-* ChartType  :: Type of chart to draw
+* [TheControl](#control) :: Reference to the webbrowser-Control
+* [ChartType](#charttype)  :: Type of chart to draw
 * DataSourceType  :: Type of datasource
 * DataSource  :: Data source
 * DataFieldNames  :: list of fieldnames for the data
