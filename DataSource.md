@@ -5,7 +5,7 @@ DataSource
 This class contains methods and properties corresponding to the data source for the chart.
 
 ## Methods
-* none
+* [Init](#init)
 
 ## Properties
 * [DataFieldNames](#datafieldnames)
@@ -40,6 +40,28 @@ myChart.Chart.DataSource.DataFieldNames = Array("Dataset1", "Dataset2", "Dataset
 
 ### Related to:
 [LabelFieldName](#LabelFieldName), [ObjectName](#ObjectName), [Recordset](#Recordset), [SQLStatement](#SQLStatement)
+
+## Init
+
+### Description:
+In this property you pass the name(s) of the field(s) that contains the data to be displayed.
+
+### Parameters
+* DataSourceType :: x
+* DataSource  :: x
+* [DataFieldNames](#datafieldnames)  :: x
+* [LabelFieldName](#labelfieldname)  :: x
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myChart.Chart.DataSource.Init (dstTableName, "tbl_DemoData")
+```
+
+### Related to:
+---
 
 ## LabelFieldName
 
