@@ -145,15 +145,15 @@ myChart.Chart.DrawChart
 ## Init
 
 ### Description:
-Calling this method draws the chart and displays it in the web browser control.
+Calling this method, you can init the chart with some optional parameters. 
 
 ### Parameters
-* TheControl
-* ChartType
-* DataSourceType
-* DataSource
-* DataFieldNames
-* LabelFieldName
+* TheControl :: Reference to the webbrowser-Control
+* ChartType  :: Type of chart to draw
+* DataSourceType  :: Type of datasource
+* DataSource  :: Data source
+* DataFieldNames  :: list of fieldnames for the data
+* LabelFieldName  :: name of the label field
 
 ### Sample code:
 ```vba
