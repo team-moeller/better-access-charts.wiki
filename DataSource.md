@@ -44,7 +44,7 @@ myChart.Chart.DataSource.DataFieldNames = Array("Dataset1", "Dataset2", "Dataset
 ## Init
 
 ### Description:
-In this property you pass the name(s) of the field(s) that contains the data to be displayed.
+Calling this method, you can init the data source with some optional parameters.
 
 ### Parameters
 * DataSourceType :: Type of data source
