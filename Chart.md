@@ -107,7 +107,7 @@ BarChart
 
 ### Sample code:
 ```vba
-myChart.ChartType= chChartType.Line
+myChart.ChartType = chChartType.Line
 ```
 
 ### Related to:
