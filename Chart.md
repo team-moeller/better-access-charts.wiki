@@ -21,7 +21,7 @@ This class contains methods and properties corresponding to the chart.
 ## Properties
 * [AreaFilled](#areafilled)
 * [AspectRatio](#aspectratio)
-* [ChartBackgroundColor](#chartbackgroundcolor)
+* [BackgroundColor](#backgroundcolor)
 * [ChartType](#charttype)
 * [Control](#control)
 * [ShowDownloadLink](#showdownloadlink)
@@ -65,7 +65,7 @@ myChart.AspectRatio = 2
 ### Related to:
 --
 
-## ChartBackgroundColor
+## BackgroundColor
 
 ### Description:
 With this property you can specify the background color of the chart. By default, the background is transparent.
@@ -81,7 +81,7 @@ You can specify the background color in four ways:
 
 ### Sample code:
 ```vba
-myChart.Chart.ChartBackgroundColor = "rgb(255,123,147)"
+myChart.Chart.BackgroundColor = "rgb(255,123,147)"
 ```
 
 ### Related to:
