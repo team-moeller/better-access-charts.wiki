@@ -81,7 +81,7 @@ You can specify the background color in four ways:
 
 ### Sample code:
 ```vba
-myChart.Chart.BackgroundColor = "rgb(255,123,147)"
+myChart.BackgroundColor = "rgb(255,123,147)"
 ```
 
 ### Related to:
@@ -107,7 +107,7 @@ BarChart
 
 ### Sample code:
 ```vba
-myChart.Chart.ChartType= chChartType.Line
+myChart.ChartType= chChartType.Line
 ```
 
 ### Related to:
@@ -123,7 +123,7 @@ In this property you pass a reference to the web browser control in which the ch
 
 ### Sample code:
 ```vba
-Set myChart.Chart.Control = Me.ctlWebbrowser
+Set myChart.Control = Me.ctlWebbrowser
 ```
 
 ### Related to:
@@ -136,7 +136,7 @@ Calling this method draws the chart and displays it in the web browser control.
 
 ### Sample code:
 ```vba
-myChart.Chart.DrawChart
+myChart.DrawChart
 ```
 
 ### Related to:
@@ -157,7 +157,7 @@ Calling this method, you can init the chart with some optional parameters.
 
 ### Sample code:
 ```vba
-myChart.Chart.Init(Me.ctlWebBrowser)
+myChart.Init(Me.ctlWebBrowser)
 ```
 
 ### Related to:
@@ -173,7 +173,7 @@ False
 
 ### Sample code:
 ```vba
-myChart.Chart.ShowDownloadLink = True
+myChart.ShowDownloadLink = True
 ```
 
 ### Related to:
