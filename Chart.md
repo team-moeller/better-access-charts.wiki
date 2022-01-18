@@ -47,7 +47,7 @@ myChart.AreaFilled = True
 ```
 
 ### Related to:
-[ChartType](#charttype)
+[ChartType](#charttype), [StackedChart](#stackedchart)
 
 ## AspectRatio
 
@@ -111,7 +111,7 @@ myChart.ChartType = chChartType.Line
 ```
 
 ### Related to:
---
+[AreaFilled](#areafilled), [StackedChart](#stackedchart)
 
 ## Control
 
@@ -197,4 +197,4 @@ False
 myChart.StackedChart = True
 ```
 ### Related to:
-[ChartType](#charttype)
+[ChartType](#charttype), [AreaFilled](#areafilled)
