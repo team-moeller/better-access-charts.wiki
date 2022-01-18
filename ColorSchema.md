@@ -8,7 +8,7 @@ This class contains methods and properties corresponding to the color schema.
 * none
 
 ## Properties
-* [ColorSchema](#colorschema)
+* [Name](#name)
 <br>
 
 ## Detailed description
@@ -16,7 +16,7 @@ The following sections contain a detailed description of the methods and propert
 <br>
 <br>
 
-## ColorSchema
+## Name
 
 ### Description:
 With this property you pass the name of the color schema.
@@ -29,7 +29,7 @@ brewer.Paired12
 
 ### Sample code:
 ```vba
-myChart.Chart.ColorSchema.ColorSchema = "brewer.Paired12"
+myChart.Chart.ColorSchema.Name = "brewer.Paired12"
 ```
 ### Related to:
 --
