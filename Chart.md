@@ -47,7 +47,7 @@ myChart.AreaFilled = True
 ```
 
 ### Related to:
---
+[ChartType](#charttype)
 
 ## AspectRatio
 
