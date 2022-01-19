@@ -24,6 +24,7 @@ This class contains methods and properties corresponding to the chart.
 * [BackgroundColor](#backgroundcolor)
 * [ChartType](#charttype)
 * [Control](#control)
+* [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowDownloadLink](#showdownloadlink)
 * [StackedChart](#stackedchart)
 <br>
@@ -49,6 +50,7 @@ myChart.AreaFilled = True
 ### Related to:
 [ChartType](#charttype), [StackedChart](#stackedchart)
 
+
 ## AspectRatio
 
 ### Description:
@@ -64,6 +66,7 @@ myChart.AspectRatio = 2
 
 ### Related to:
 --
+
 
 ## BackgroundColor
 
@@ -86,6 +89,7 @@ myChart.BackgroundColor = "rgb(255,123,147)"
 
 ### Related to:
 --
+
 
 ## ChartType
 
@@ -113,6 +117,7 @@ myChart.ChartType = chChartType.Line
 ### Related to:
 [AreaFilled](#areafilled), [StackedChart](#stackedchart)
 
+
 ## Control
 
 ### Description:
@@ -129,6 +134,7 @@ Set myChart.Control = Me.ctlWebbrowser
 ### Related to:
 --
 
+
 ## DrawChart
 
 ### Description:
@@ -141,6 +147,7 @@ myChart.DrawChart
 
 ### Related to:
 --
+
 
 ## Init
 
@@ -163,6 +170,26 @@ myChart.Init(Me.ctlWebBrowser)
 ### Related to:
 --
 
+
+## SaveHtmlFileForDebugging
+
+### Description:
+When set to true the html string is saved in a file for debugging.<br>
+Path: Current Project<br>
+Filename: BetterAccessChart_{WebBrowserControlName}.html
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myPivot.SaveHtmlFileForDebugging = True
+```
+
+### Related to:
+--
+
+
 ## ShowDownloadLink
 
 ### Description:
@@ -178,6 +205,7 @@ myChart.ShowDownloadLink = True
 
 ### Related to:
 --
+
 
 ## StackedChart
 
