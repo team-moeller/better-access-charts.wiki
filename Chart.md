@@ -17,6 +17,7 @@ This class contains methods and properties corresponding to the chart.
 ## Methods
 * [DrawChart](#drawchart)
 * [Init](#init)
+* [ShowInBrowser](#showinbrowser)
 
 ## Properties
 * [AreaFilled](#areafilled)
@@ -201,6 +202,20 @@ False
 ### Sample code:
 ```vba
 myChart.ShowDownloadLink = True
+```
+
+### Related to:
+--
+
+
+## ShowInBrowser
+
+### Description:
+Calling this method draws the chart and displays it in the default browser.
+
+### Sample code:
+```vba
+myChart.ShowInBrowser
 ```
 
 ### Related to:
