@@ -147,7 +147,7 @@ myChart.DrawChart
 ```
 
 ### Related to:
---
+[ShowInBrowser](#showinbrowser)
 
 
 ## Init
@@ -219,7 +219,7 @@ myChart.ShowInBrowser
 ```
 
 ### Related to:
---
+[DrawChart](#drawchart)
 
 
 ## StackedChart
