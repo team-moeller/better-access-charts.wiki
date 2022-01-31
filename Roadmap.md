@@ -12,10 +12,12 @@ This step is about enabling simple data binding. The project only makes sense if
 These two steps provide the essential functions for creating charts.
 ### ✔Level 2: Simple enhancements
 This step is about adding simple enhancements to the chart. First it should be possible to add a title and a legend and specify its positions. Some basic specifications of the axes would be helpful too.
-## ✔Level 3: Multiple datasets
+### ✔Level 3: Multiple datasets
 With multiple datasets it is possible to make comparisons between the data series. This is also the basis for stacked charts.
-# Level 4: Influence the appearance
+## ✔Level 4: Influence the appearance
 This step is about customizing colors and fonts. The two missing chart types bubble and scatter should be made available.
+# Level 5: Refactor class module
+This step is about dividing the class module with its 47 properties into different classes. This increases clarity and improves programmability.
 # Level next
 In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
 * second axis (x, y)
