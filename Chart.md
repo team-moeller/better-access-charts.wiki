@@ -24,6 +24,7 @@ This class contains methods and properties corresponding to the chart.
 * [BackgroundColor](#backgroundcolor)
 * [ChartType](#charttype)
 * [Control](#control)
+* [DisplayIn](#displayin)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowDownloadLink](#showdownloadlink)
 * [StackedChart](#stackedchart)
