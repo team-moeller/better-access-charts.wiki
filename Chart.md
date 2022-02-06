@@ -155,15 +155,15 @@ myChart.CreateChart
 ### Description:
 Here you can specify where the created chart is shown.
 The following values are available:
-* WebbrowserControl
-* SystemWebbrowser
+* chWebBrowserControl
+* chSystemBrowser
 
 ### Default value:
-WebbrowserControl
+chWebbrowserControl
 
 ### Sample code:
 ```vba
-myChart.DisplayIn = chDisplayIn.WebbrowserControl
+myChart.DisplayIn = chDisplayIn.chWebbrowserControl
 ```
 
 ### Related to:
