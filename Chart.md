@@ -15,7 +15,7 @@ This class contains methods and properties corresponding to the chart.
 * [YAxis](axis)
 
 ## Methods
-* [DrawChart](#drawchart)
+* [CreateChart](#createchart)
 * [Init](#init)
 * [ShowInBrowser](#showinbrowser)
 
@@ -136,18 +136,18 @@ Set myChart.Control = Me.ctlWebbrowser
 --
 
 
-## DrawChart
+## CreateChart
 
 ### Description:
-Calling this method draws the chart and displays it in the web browser control.
+Calling this method creates the chart and displays it in the control specified via "DisplayIn".
 
 ### Sample code:
 ```vba
-myChart.DrawChart
+myChart.CreateChart
 ```
 
 ### Related to:
-[ShowInBrowser](#showinbrowser)
+[DisplayIn](#displayin)
 
 
 ## Init
