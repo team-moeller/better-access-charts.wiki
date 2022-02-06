@@ -138,7 +138,7 @@ Set myChart.Control = Me.ctlWebbrowser
 ## CreateChart
 
 ### Description:
-Calling this method creates the chart and displays it in the control specified via "DisplayIn".
+Calling this method creates the chart and displays it in the control specified via "DisplayIn" property.
 
 ### Sample code:
 ```vba
@@ -147,6 +147,27 @@ myChart.CreateChart
 
 ### Related to:
 [DisplayIn](#displayin)
+
+
+## DisplayIn
+
+### Description:
+Here you can specify where the created chart is shown.
+The following values are available:
+* WebbrowserControl
+* SystemWebbrowser
+
+### Default value:
+WebbrowserControl
+
+### Sample code:
+```vba
+myChart.DisplayIn = chDisplayIn.WebbrowserControl
+```
+
+### Related to:
+[CreateChart](#createchart)
+
 
 
 ## Init
