@@ -178,15 +178,15 @@ myChart.DisplayIn = chDisplayIn.chWebbrowserControl
 ## Init
 
 ### Description:
-Calling this method, you can init the chart with some optional parameters. 
+Calling this method, you can initialize the chart with some optional parameters. 
 
 ### Parameters
-* [TheControl](#control) :: Reference to the Control where the chart should be shown
+* [TheControl](#control)  :: Reference to the control where the chart should be shown
 * [ChartType](#charttype)  :: Type of chart to draw
 * DataSourceType  :: Type of datasource
 * DataSource  :: Data source
-* DataFieldNames  :: list of fieldnames for the data
-* LabelFieldName  :: name of the label field
+* DataFieldNames  :: List of fieldnames for the data
+* LabelFieldName  :: Name of the label field
 
 ### Sample code:
 ```vba
