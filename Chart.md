@@ -186,7 +186,7 @@ Calling this method, you can initialize the chart with some optional parameters.
 * DataSourceType  :: Type of datasource
 * DataSource  :: Data source
 * DataFieldNames  :: List of fieldnames for the data
-* [LabelFieldName](/datasource#labelfieldname)  :: Name of the label field
+* [LabelFieldName](https://github.com/team-moeller/better-access-charts/wiki/datasource#labelfieldname)  :: Name of the label field
 
 ### Sample code:
 ```vba
