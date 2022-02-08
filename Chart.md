@@ -28,6 +28,8 @@ This class contains methods and properties corresponding to the chart.
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowDownloadLink](#showdownloadlink)
 * [StackedChart](#stackedchart)
+* [WebBrowserControl](#webbrowsercontrol)
+* [WebBrowserActiveX](#webbrowseractivex)
 <br>
 
 ## Detailed description
@@ -156,6 +158,7 @@ myChart.CreateChart
 Here you can specify where the created chart is shown.
 The following values are available:
 * chWebBrowserControl
+* chWebBrowserActiveX
 * chSystemBrowser
 
 ### Default value:
@@ -248,3 +251,39 @@ myChart.StackedChart = True
 ```
 ### Related to:
 [ChartType](#charttype), [AreaFilled](#areafilled)
+
+
+## WebBrowserControl
+
+### Description:
+In this property you pass a reference to the web browser control in which the chart is to be displayed.<br>
+By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserControl".
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myChart.WebBrowserControl= Me.ctlWebbrowser
+```
+
+### Related to:
+[DisplayIn](#displayin)
+
+
+## WebBrowserActiveX
+
+### Description:
+In this property you pass a reference to the web browser activex control in which the chart is to be displayed.<br>
+By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserActiveX".
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myChart.WebBrowserActiveX= Me.ctlWebbrowserActiveX
+```
+
+### Related to:
+[DisplayIn](#displayin)
