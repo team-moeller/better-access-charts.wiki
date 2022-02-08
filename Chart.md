@@ -124,7 +124,8 @@ myChart.ChartType = chChartType.Line
 ## Control
 
 ### Description:
-In this property you pass a reference to the web browser control in which the chart is to be displayed.
+This property is write only.<br>
+This property accepts an object and assigns that control to the appropriate property according to its type.
 
 ### Default value:
 --
