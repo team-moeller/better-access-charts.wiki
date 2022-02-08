@@ -181,7 +181,7 @@ myChart.DisplayIn = chDisplayIn.chWebbrowserControl
 Calling this method, you can init the chart with some optional parameters. 
 
 ### Parameters
-* [TheControl](#control) :: Reference to the webbrowser-Control
+* [TheControl](#control) :: Reference to the Control where the chart should be shown
 * [ChartType](#charttype)  :: Type of chart to draw
 * DataSourceType  :: Type of datasource
 * DataSource  :: Data source
