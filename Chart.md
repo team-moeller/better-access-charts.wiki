@@ -185,7 +185,7 @@ Calling this method, you can initialize the chart with some optional parameters.
 * [ChartType](#charttype)  :: Type of chart to draw
 * DataSourceType  :: Type of datasource
 * DataSource  :: Data source
-* DataFieldNames  :: List of fieldnames for the data
+* [DataFieldNames](https://github.com/team-moeller/better-access-charts/wiki/datasource#datafieldnames)  :: List of fieldnames for the data
 * [LabelFieldName](https://github.com/team-moeller/better-access-charts/wiki/datasource#labelfieldname)  :: Name of the label field
 
 ### Sample code:
