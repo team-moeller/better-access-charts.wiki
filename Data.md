@@ -19,13 +19,64 @@ The following sections contain a detailed description of the methods and propert
 <br>
 <br>
 
-## Name
+## AddData
 
 ### Description:
 With this property you pass the name of the color schema.
 
-A full list of available color schemes can be found here:
-[https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html](https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html)
+### Parameters
+* x
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+```
+### Related to:
+--
+
+## AddDatasetName
+
+### Description:
+With this property you pass the name of the color schema.
+
+### Parameters
+* x
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+```
+### Related to:
+--
+
+## AddLabel
+
+### Description:
+With this property you pass the name of the color schema.
+
+### Parameters
+* x
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+```
+### Related to:
+--
+
+## AddLabels
+
+### Description:
+With this property you pass the name of the color schema.
 
 ### Parameters
 * x
