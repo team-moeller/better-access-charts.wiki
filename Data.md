@@ -5,10 +5,13 @@ Data
 This class holds the data in a format optimized for chart.js.
 
 ## Methods
-* none
+* [AddData](#adddata)
+* [AddDatasetName](#adddatasetname)
+* [AddLabel](#addlabel)
+* [AddLabels](#addlabels)
 
 ## Properties
-* [Name](#name)
+* none
 <br>
 
 ## Detailed description
