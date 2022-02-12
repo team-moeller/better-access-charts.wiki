@@ -28,9 +28,6 @@ This method adds a series of values to the named dataset
 * TheDataset :: Name of the dataset, if no dataset with this name is available, one will be created
 * TheData :: string with data values in the format of the defined chart type
 
-### Default value:
---
-
 ### Sample code:
 ```vba
 myChart.Chart.Data.AddData "MyDemoData", "1,2,3,4,5,6"
@@ -45,9 +42,6 @@ This method initializes and names a new dataset.
 
 ### Parameters
 * TheDatasetName
-
-### Default value:
---
 
 ### Sample code:
 ```vba
@@ -64,9 +58,6 @@ This method adds a single label.
 ### Parameters
 * TheLabel
 
-### Default value:
---
-
 ### Sample code:
 ```vba
 myChart.Chart.Data.AddLabel "Demo"
@@ -81,9 +72,6 @@ This method adds a list of labels.
 
 ### Parameters
 * TheLabels :: array or comma separated list
-
-### Default value:
---
 
 ### Sample code:
 ```vba
