@@ -26,7 +26,7 @@ This method adds a series of values to the named dataset
 
 ### Parameters
 * TheDataset :: Name of the dataset, if no dataset with this name is available, one will be created
-* TheData :: string with data values in the form of the defined chart type
+* TheData :: string with data values in the format of the defined chart type
 
 ### Default value:
 --
