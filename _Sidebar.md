@@ -3,6 +3,7 @@
   * [BetterAccessCharts](betteraccesscharts)
     * [Chart](chart)
       * [ColorSchema](colorschema)
+      * [Data](data)
       * [DataLabels](datalabels)
         * [Font](font)
       * [DataSource](datasource)
