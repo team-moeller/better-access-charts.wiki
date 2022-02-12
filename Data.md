@@ -22,17 +22,18 @@ The following sections contain a detailed description of the methods and propert
 ## AddData
 
 ### Description:
-With this property you pass the name of the color schema.
+This method adds a series of values to the named dataset
 
 ### Parameters
-* x
+* TheDataset :: Name of the dataset, if no dataset with this name is available, one will be created
+* TheData :: string with data values in the form of the defined chart type
 
 ### Default value:
 --
 
 ### Sample code:
 ```vba
-myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+myChart.Chart.Data.AddData "MyDemoData", "1,2,3,4,5,6"
 ```
 ### Related to:
 --
@@ -40,17 +41,17 @@ myChart.Chart.ColorSchema.Name = "brewer.Paired12"
 ## AddDatasetName
 
 ### Description:
-With this property you pass the name of the color schema.
+This method initializes and names a new dataset.
 
 ### Parameters
-* x
+* TheDatasetName
 
 ### Default value:
 --
 
 ### Sample code:
 ```vba
-myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+myChart.Data.AddDatasetName "DemoData"
 ```
 ### Related to:
 --
@@ -58,17 +59,17 @@ myChart.Chart.ColorSchema.Name = "brewer.Paired12"
 ## AddLabel
 
 ### Description:
-With this property you pass the name of the color schema.
+This method adds a single label.
 
 ### Parameters
-* x
+* TheLabel
 
 ### Default value:
 --
 
 ### Sample code:
 ```vba
-myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+myChart.Chart.Data.AddLabel "Demo"
 ```
 ### Related to:
 --
@@ -76,17 +77,17 @@ myChart.Chart.ColorSchema.Name = "brewer.Paired12"
 ## AddLabels
 
 ### Description:
-With this property you pass the name of the color schema.
+This method adds a list of labels.
 
 ### Parameters
-* x
+* TheLabels :: array or comma separated list
 
 ### Default value:
 --
 
 ### Sample code:
 ```vba
-myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+myChart.Chart.Data.AddLabels "Jan,Feb"
 ```
 ### Related to:
 --
