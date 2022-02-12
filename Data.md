@@ -27,8 +27,11 @@ With this property you pass the name of the color schema.
 A full list of available color schemes can be found here:
 [https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html](https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html)
 
+### Parameters
+* x
+
 ### Default value:
-brewer.Paired12
+--
 
 ### Sample code:
 ```vba
