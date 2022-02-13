@@ -211,7 +211,7 @@ By setting this property the value for the property [DisplayIn](#displayin) is s
 
 ### Sample code:
 ```vba
-Set myChart.WebBrowserActiveX= Me.ctlImage
+Set myChart.WebBrowserActiveX = Me.imgChart
 ```
 
 ### Related to:
