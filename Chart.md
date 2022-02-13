@@ -161,6 +161,7 @@ Here you can specify where the created chart is shown.
 The following values are available:
 * chWebBrowserControl
 * chWebBrowserActiveX
+* chImageControl
 * chSystemBrowser
 
 ### Default value:
