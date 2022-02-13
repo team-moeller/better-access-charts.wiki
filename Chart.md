@@ -199,6 +199,24 @@ myChart.Init(Me.ctlWebBrowser)
 --
 
 
+## ImageControl
+
+### Description:
+In this property you pass a reference to the image control in which the chart is to be displayed.<br>
+By setting this property the value for the property [DisplayIn](#displayin) is set to "chImageControl".
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myChart.WebBrowserActiveX= Me.ctlImage
+```
+
+### Related to:
+[DisplayIn](#displayin)
+
+
 ## SaveHtmlFileForDebugging
 
 ### Description:
