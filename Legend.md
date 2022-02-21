@@ -4,6 +4,9 @@ Legend
 ## Purpose / Description
 This class contains methods and properties corresponding to the legend.
 
+## Sub-Classes
+* [Font](font)
+
 ## Methods
 * none
 
