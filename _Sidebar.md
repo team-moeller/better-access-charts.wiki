@@ -10,6 +10,7 @@
       * [Defaults](defaults)
         * [Font](font)
       * [Legend](legend)
+        * [Font](font)
       * [Title](title)
       * [XAxis](axis)
       * [YAxis](axis)
