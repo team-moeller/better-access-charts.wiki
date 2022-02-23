@@ -11,6 +11,7 @@ This class contains methods and properties corresponding to the legend.
 * none
 
 ## Properties
+* [Align](#align)
 * [Position](#position)
 * [Show](#show)
 <br>
@@ -19,6 +20,27 @@ This class contains methods and properties corresponding to the legend.
 The following sections contain a detailed description of the methods and properties.
 <br>
 <br>
+
+## Align
+
+### Description:
+With this property you specify the alignment of the legend.
+
+### Possible values:
+* alStart
+* alCenter
+* alEnd
+
+### Default value:
+chAlign.alCenter
+
+### Sample code:
+```vba
+myChart.Legend.Align = chAlign.alEnd
+```
+
+### Related to:
+[Show](#show)
 
 ## Position
 
@@ -32,11 +54,11 @@ With this property you specify the position of the legend.
 * posRight
 
 ### Default value:
-posTop
+chPosition.posTop
 
 ### Sample code:
 ```vba
-myChart.Legend.Position = posTop
+myChart.Legend.Position = chPosition.posTop
 ```
 
 ### Related to:
