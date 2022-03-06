@@ -11,6 +11,7 @@
         * [Font](font)
       * [Legend](legend)
         * [Font](font)
+      * [RadialAxis](axis)
       * [Title](title)
       * [XAxis](axis)
       * [YAxis](axis)
