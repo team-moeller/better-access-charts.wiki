@@ -9,6 +9,7 @@ This page gives an overview of the documentation for Better Access Charts.
       * [Defaults](defaults)
         * [Font](font)
       * [Legend](legend)
+      * [RadialAxis](axis)
       * [Title](title)
       * [XAxis](axis)
       * [YAxis](axis)
