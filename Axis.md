@@ -1,8 +1,8 @@
 ## Class name
-XAxis / YAxis
+RadialAxis / XAxis / YAxis
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the X- and the YAxis.
+This class contains methods and properties corresponding to the Radial-, the X- and the YAxis.
 
 ## Methods
 * none
@@ -23,7 +23,7 @@ The following sections contain a detailed description of the methods and propert
 ## BeginAtZero
 
 ### Description:
-With this property you can specify if the x-axis starts with zero instead of the smallest value.
+With this property you can specify if the axis starts with zero instead of the smallest value.
 
 ### Default value:
 False
@@ -39,7 +39,8 @@ myChart.Chart.XAxis.BeginAtZero= True
 ## LabelText
 
 ### Description:
-In this property you pass the text for the label of the axis.
+In this property you pass the text for the label of the axis.<br>
+This property is not used by radial axis.
 
 ### Default value:
 --
@@ -55,7 +56,7 @@ myChart.Chart.XAxis.LabelText = "Demo for x-axes label"
 ## Show
 
 ### Description:
-With this property you can specify, if a axis is shown.
+With this property you can specify if an axis is shown.
 
 ### Default value:
 The default value depends on the chart type:
@@ -73,7 +74,8 @@ myChart.Chart.XAxis.Show = True
 ## TicksMax
 
 ## Description:
-In this property you pass the maximum value for the ticks of the axis. This can be a number, a date or the name of a category.
+In this property you pass the maximum value for the ticks of the axis. This can be a number, a date or the name of a category.<br>
+In polar and radar charts only, numbers are allowed.
 
 ### Default value:
 --
@@ -89,7 +91,8 @@ myChart.Chart.XAxis.TicksMax = 2
 ## TicksMin
 
 ## Description:
-In this property you pass the minimum value for the ticks of the axis. This can be a number, a date or the name of a category.
+In this property you pass the minimum value for the ticks of the axis. This can be a number, a date or the name of a category.<br>
+In polar and radar charts only, numbers are allowed.
 
 ### Default value:
 --
