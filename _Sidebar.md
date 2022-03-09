@@ -13,6 +13,7 @@
         * [Font](font)
       * [RadialAxis](axis)
       * [Title](title)
+        * [Font](font)
       * [XAxis](axis)
       * [YAxis](axis)
     * [Helper](helper)
