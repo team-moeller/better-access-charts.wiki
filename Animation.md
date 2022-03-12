@@ -48,11 +48,11 @@ This website shows how the concept works:[https://easings.net/](https://easings.
 See [https://easings.net/](https://easings.net/)
 
 ### Default value:
-brewer.Paired12
+{empty}, which leads to 'easeOutQuart'
 
 ### Sample code:
 ```vba
-myChart.Animation.Easing = chAnimation.
+myChart.Animation.Easing = chAnimation.easeOutQuart
 ```
 ### Related to:
 --
