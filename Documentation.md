@@ -2,6 +2,7 @@ This page gives an overview of the documentation for Better Access Charts.
 
   * [BetterAccessCharts](betteraccesscharts)
     * [Chart](chart)
+      * [Animation](animation)
       * [ColorSchema](colorschema)
       * [DataLabels](datalabels)
         * [Font](font)
