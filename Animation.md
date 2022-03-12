@@ -52,7 +52,7 @@ brewer.Paired12
 
 ### Sample code:
 ```vba
-myChart.Chart.ColorSchema.Name = "brewer.Paired12"
+myChart.Animation.Easing = chAnimation.
 ```
 ### Related to:
 --
