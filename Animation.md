@@ -22,7 +22,7 @@ The following sections contain a detailed description of the methods and propert
 ### Description:
 With this property you can set the duration of the animation.
 
-The value is given in milliseconds. So, for the duration of one second you enter the value 1000.
+The value is given in milliseconds. So, for a duration of one second you enter the value 1000.
 
 ### Default value:
 --
