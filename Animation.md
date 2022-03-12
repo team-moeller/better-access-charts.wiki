@@ -41,8 +41,11 @@ myChart.Animation.Duration = 1000
 With this property you can set the easing of the animation.
 
 Easing functions specify the rate of change of a parameter over time.
-This website shows how the concept works:
-[https://easings.net/](https://easings.net/)
+
+This website shows how the concept works:[https://easings.net/](https://easings.net/)
+
+### Possible values:
+See [https://easings.net/](https://easings.net/)
 
 ### Default value:
 brewer.Paired12
