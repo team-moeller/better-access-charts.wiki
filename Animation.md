@@ -38,10 +38,11 @@ myChart.Animation.Duration = 1000
 ## Easing
 
 ### Description:
-With this property you pass the name of the color schema.
+With this property you can set the easing of the animation.
 
-A full list of available color schemes can be found here:
-[https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html](https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html)
+Easing functions specify the rate of change of a parameter over time.
+:
+[https://easings.net/](https://easings.net/)
 
 ### Default value:
 brewer.Paired12
