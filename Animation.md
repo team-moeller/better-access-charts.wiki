@@ -25,7 +25,7 @@ With this property you can set the duration of the animation.
 The value is given in milliseconds. So, for the duration of one second you enter the value 1000.
 
 ### Default value:
-none
+--
 
 ### Sample code:
 ```vba
