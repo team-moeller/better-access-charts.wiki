@@ -276,24 +276,6 @@ myChart.StackedChart = True
 [ChartType](#charttype), [AreaFilled](#areafilled)
 
 
-## WebBrowserControl
-
-### Description:
-In this property you pass a reference to the web browser control in which the chart is to be displayed.<br>
-By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserControl".
-
-### Default value:
---
-
-### Sample code:
-```vba
-Set myChart.WebBrowserControl= Me.ctlWebbrowser
-```
-
-### Related to:
-[DisplayIn](#displayin)
-
-
 ## WebBrowserActiveX
 
 ### Description:
@@ -306,6 +288,24 @@ By setting this property the value for the property [DisplayIn](#displayin) is s
 ### Sample code:
 ```vba
 Set myChart.WebBrowserActiveX= Me.ctlWebbrowserActiveX
+```
+
+### Related to:
+[DisplayIn](#displayin)
+
+
+## WebBrowserControl
+
+### Description:
+In this property you pass a reference to the web browser control in which the chart is to be displayed.<br>
+By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserControl".
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myChart.WebBrowserControl= Me.ctlWebbrowser
 ```
 
 ### Related to:
