@@ -31,8 +31,8 @@ This class contains methods and properties corresponding to the chart.
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowDownloadLink](#showdownloadlink)
 * [StackedChart](#stackedchart)
-* [WebBrowserControl](#webbrowsercontrol)
 * [WebBrowserActiveX](#webbrowseractivex)
+* [WebBrowserControl](#webbrowsercontrol)
 <br>
 
 ## Detailed description
