@@ -4,6 +4,9 @@ Title
 ## Purpose / Description
 This class contains methods and properties corresponding to the title.
 
+## Sub-Classes
+* [Font](font)
+
 ## Methods
 * none
 
