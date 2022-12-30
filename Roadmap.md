@@ -16,9 +16,9 @@ This step is about adding simple enhancements to the chart. First it should be p
 With multiple datasets it is possible to make comparisons between the data series. This is also the basis for stacked charts.
 ### ✔Level 4: Influence the appearance
 This step is about customizing colors and fonts. The two missing chart types bubble and scatter should be made available.
-## ✔Level 5: Refactor the class module
+### ✔Level 5: Refactor the class module
 This step is about dividing the class module with its 47 properties into different classes. This increases clarity and improves programmability.
-# Level 6: Support use in reports
+## ✔Level 6: Support use in reports
 This step is about finding a solution how to use Better Access Charts in reports.
 # Level next
 In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
