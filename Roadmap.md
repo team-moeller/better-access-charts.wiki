@@ -20,6 +20,8 @@ This step is about customizing colors and fonts. The two missing chart types bub
 This step is about dividing the class module with its 47 properties into different classes. This increases clarity and improves programmability.
 ## ✔Level 6: Support use in reports
 This step is about finding a solution how to use Better Access Charts in reports.
+# Level 7: Adaption to chart.js V3
+This step is about making the necessary adjustments for version 3 of chart.js.
 # Level next
 In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
 * second axis (x, y)
