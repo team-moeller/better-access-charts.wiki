@@ -22,6 +22,7 @@ This step is about dividing the class module with its 47 properties into differe
 This step is about finding a solution how to use Better Access Charts in reports.
 # Level 7: Adaption to chart.js V3
 This step is about making the necessary adjustments for version 3 of chart.js.
+Due to some research it is obvious that we have to wait for the new webbrowser control in Access.
 # Level next
 In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
 * second axis (x, y)
