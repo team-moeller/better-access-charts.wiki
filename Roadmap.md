@@ -18,7 +18,7 @@ With multiple datasets it is possible to make comparisons between the data serie
 This step is about customizing colors and fonts. The two missing chart types bubble and scatter should be made available.
 ### ✔Level 5: Refactor the class module
 This step is about dividing the class module with its 47 properties into different classes. This increases clarity and improves programmability.
-## ✔Level 6: Support use in reports
+### ✔Level 6: Support use in reports
 This step is about finding a solution how to use Better Access Charts in reports.
 ## ✔Level 7: Adaption to the new access webbrowser control
 This step is about the necessary changes to adapt the new Access webbrowser control-
