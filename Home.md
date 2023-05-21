@@ -3,7 +3,7 @@ Welcome to the Better Access Charts wiki!
 ## 🗺 [Roadmap](wiki/roadmap)
 Take a look at the [roadmap](wiki/roadmap) to get an idea what is coming next.
 
-## [Available versions](wiki/available-versions)
+## :dvd: [Available versions](wiki/available-versions)
 Get a brief overview about the available versions
 
 ## 📜 [Documentation](wiki/documentation)
