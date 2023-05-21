@@ -1,0 +1,1 @@
+This table give a brief overview about the available versions and their capabilities.
