@@ -6,6 +6,9 @@ Take a look at the [roadmap](wiki/roadmap) to get an idea what is coming next.
 ## 📜 [Documentation](wiki/documentation)
 Visit the [documentation](wiki/documentation) to learn more about the available properties.
 
+## [Available versions](wiki/available versions)
+Get a brief overview about the available versions
+
 ## 🔗 [Useful links](wiki/useful-links)
 Some [useful links](wiki/useful-links) to learn more about chart.js or the webbrowser control.
 
