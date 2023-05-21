@@ -4,7 +4,7 @@ Welcome to the Better Access Charts wiki!
 Take a look at the [roadmap](wiki/roadmap) to get an idea what is coming next.
 
 ## :dvd: [Available versions](wiki/available-versions)
-Get a brief overview about the available versions
+Get a brief overview about the available versions.
 
 ## 📜 [Documentation](wiki/documentation)
 Visit the [documentation](wiki/documentation) to learn more about the available properties.
