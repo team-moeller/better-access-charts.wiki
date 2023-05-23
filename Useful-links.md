@@ -1,5 +1,7 @@
 On this page I will post some useful links related to the web browser control and chart.js.
 # Web browser control
+* Microsoft documentation EdgeBrowserControl object (Access)
+  * https://learn.microsoft.com/en-us/office/vba/api/access.edgebrowsercontrol
 * Microsoft documentation WebBrowserControl object (Access):
   * https://docs.microsoft.com/en-us/office/vba/api/access.webbrowsercontrol
 * Everything You Never Wanted to Know About the Access Modern WebBrowser Control
