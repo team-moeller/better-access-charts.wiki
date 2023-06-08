@@ -25,10 +25,10 @@ This step is about dividing the class module with its 47 properties into differe
 ### ✔Level 6: Support use in reports
 This step is about finding a solution how to use Better Access Charts in reports.
 
-## ✔Level 7: Adaption to the new Access webbrowser control
+### ✔Level 7: Adaption to the new Access webbrowser control
 This step is about the necessary changes to adapt the new Access webbrowser control.
 
-# Level 8: Adaptation to chart.js V3
+## ✔Level 8: Adaptation to chart.js V3
 This step is about making the necessary adjustments for version 3 of chart.js.
 
 # Level next
