@@ -8,7 +8,7 @@ Create a chart with all desired parameters. Finally, on the "Chart" tab, select 
 The HTML file is saved in the folder where the Better Access Charts database is saved. The file is named "BetterAccessChart_XXXXXXXXX.html". Open this file in a text editor such as Notepad++.
 
 ## 3. Adjust HTML file
-Locate the parameter you want to customize in the Chart.js documentation. Amend the HTML file accordingly.
+Search the chart.js documentation for the parameter you want to adjust. Add the necessary information to the HTML file and save the result.
 
 ## 4. Open the HTML file in the browser
 Open the HTML file you customized in the browser. Your customization should now be visible here as desired. If not, go back to step 3.
