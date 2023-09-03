@@ -20,3 +20,6 @@ Some information if you want to contribute to this project.
 
 ## ⛔ [Limitations](limitations)
 This page shows in which situations Better Access Charts cannot be used.
+
+## ➕ [Add feature](add_feature)
+Here is a step-by-step guide to adding a function from chart.js that is not available in Better Access Charts.
