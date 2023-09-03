@@ -1,1 +1,2 @@
-coming soon
+Better Access Charts provides a variety of ways to create charts with Chart.js. But not all the parameters provided by chart.js for customizing charts have been implemented.
+This article describes step by step how a parameter available in chart.js can be integrated into Better Access Charts.
