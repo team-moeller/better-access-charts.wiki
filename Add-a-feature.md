@@ -17,4 +17,4 @@ Open the HTML file you customized in the browser. Your customization should now 
 Adjust the VBA code at the appropriate place. Enter the necessary information there so that the HTML file you have customized is generated at the end.
 
 ## 6. A final note
-If you think your customization is useful for other users, please open an issue, describe the customization and attach a customized database
+If you think your customization is useful for other users, please open an issue, describe the customization and attach a customized database. I'm always interested in new ideas.
