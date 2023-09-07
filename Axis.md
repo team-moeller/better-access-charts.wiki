@@ -103,7 +103,7 @@ myChart.Chart.XAxis.TicksMax = 2
 ```
 
 ### Related to:
-[Show](#show), [TicksMin](#ticksmin), [BeginAtZero](#beginatzero)
+[TicksMin](#ticksmin), [BeginAtZero](#beginatzero)
 
 ## TicksMin
 
@@ -120,4 +120,4 @@ myChart.Chart.XAxis.TicksMin = 2
 ```
 
 ### Related to:
-[Show](#show), [TicksMax](#ticksmax), [BeginAtZero](#beginatzero)
+[TicksMax](#ticksmax), [BeginAtZero](#beginatzero)
