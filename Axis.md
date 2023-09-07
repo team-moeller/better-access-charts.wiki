@@ -8,6 +8,7 @@ This class contains methods and properties corresponding to the Radial-, the X- 
 * none
 
 ## Properties
+* [AxisType](#axistype)
 * [BeginAtZero](#beginatzero)
 * [LabelText](#labeltext)
 * [Show](#show)
@@ -20,6 +21,32 @@ This class contains methods and properties corresponding to the Radial-, the X- 
 The following sections contain a detailed description of the methods and properties.
 <br>
 <br>
+
+## AxisType
+
+### Description:
+In this property you can control the type of the axis.<br>
+Usually, the default value gives satisfactory results.
+
+### Possible values:
+- (not defined)
+- linear
+- logarithmic
+- category
+- time
+- timeseries
+
+### Default value:
+- (not defined)
+This will lead to "linear" for dates and numbers and "category" for textual values.
+
+### Sample code:
+```vba
+myChart.Chart.XAxis.AxisType = chAxisType.atLogarithmic
+```
+
+### Related to:
+--
 
 ## BeginAtZero
 
@@ -35,7 +62,7 @@ myChart.Chart.XAxis.BeginAtZero= True
 ```
 
 ### Related to:
-[BeginAtZero](#beginatzero), [Show](#show), [TicksMin](#ticksmin), [TicksMax](#ticksmax)
+[TicksMin](#ticksmin), [TicksMax](#ticksmax)
 
 ## LabelText
 
@@ -103,7 +130,7 @@ myChart.Chart.XAxis.TicksMax = 2
 ```
 
 ### Related to:
-[TicksMin](#ticksmin), [BeginAtZero](#beginatzero)
+[StepSize](#stepsize), [TicksMin](#ticksmin), [BeginAtZero](#beginatzero)
 
 ## TicksMin
 
@@ -120,4 +147,4 @@ myChart.Chart.XAxis.TicksMin = 2
 ```
 
 ### Related to:
-[TicksMax](#ticksmax), [BeginAtZero](#beginatzero)
+[StepSize](#stepsize), [TicksMax](#ticksmax), [BeginAtZero](#beginatzero)
