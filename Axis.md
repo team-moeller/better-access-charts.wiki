@@ -75,7 +75,7 @@ myChart.Chart.XAxis.Show = True
 ## StepSize
 
 ### Description:
-This property allows you to control the increment of the ticks on the x-axis.
+This property allows you to control the increment of the ticks on the axis.
 
 ### Default value:
 --
