@@ -51,7 +51,7 @@ This property is not used by radial axis.
 myChart.Chart.XAxis.LabelText = "Demo for x-axes label"
 ```
 
-## Related to:
+### Related to:
 [Show](#show)
 
 ## Show
@@ -74,7 +74,7 @@ myChart.Chart.XAxis.Show = True
 
 ## StepSize
 
-## Description:
+### Description:
 In this property you can control the step size of the ticks on the x-axis.
 
 ### Default value:
@@ -90,7 +90,7 @@ myChart.Chart.XAxis.StepSize = 2
 
 ## TicksMax
 
-## Description:
+### Description:
 In this property you pass the maximum value for the ticks of the axis. This can be a number, a date or the name of a category.<br>
 In polar and radar charts only, numbers are allowed.
 
@@ -107,7 +107,7 @@ myChart.Chart.XAxis.TicksMax = 2
 
 ## TicksMin
 
-## Description:
+### Description:
 In this property you pass the minimum value for the ticks of the axis. This can be a number, a date or the name of a category.<br>
 In polar and radar charts only, numbers are allowed.
 
