@@ -11,6 +11,7 @@ This class contains methods and properties corresponding to the Radial-, the X- 
 * [BeginAtZero](#beginatzero)
 * [LabelText](#labeltext)
 * [Show](#show)
+* [StepSize](#stepsize)
 * [TicksMax](#ticksmax)
 * [TicksMin](#ticksmin)
 <br>
@@ -70,6 +71,22 @@ myChart.Chart.XAxis.Show = True
 
 ### Related to:
 [LabelText](#labeltext)
+
+## StepSize
+
+## Description:
+In this property you can control the step size of the ticks on the x-axis.
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myChart.Chart.XAxis.StepSize = 2
+```
+
+### Related to:
+[TicksMax](#ticksmax), [TicksMin](#ticksmin)
 
 ## TicksMax
 
