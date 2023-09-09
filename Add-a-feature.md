@@ -21,5 +21,4 @@ If you think your customization is useful for other users, please open an issue,
 
 There is an article on my blog that describes this procedure in a little more detail:
 https://blog.team-moeller.de/2023/09/better-access-charts-eigene.html.
-
 The text is in German but with today's translation tools that's certainly not a problem ;-)
