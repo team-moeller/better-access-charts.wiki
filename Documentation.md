@@ -12,6 +12,8 @@ This page gives an overview of the documentation for Better Access Charts.
       * [Legend](legend)
         * [Font](font)
       * [RadialAxis](axis)
+      * [SubTitle](title)
+        * [Font](font)
       * [Title](title)
         * [Font](font)
       * [XAxis](axis)
