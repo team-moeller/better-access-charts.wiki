@@ -1,8 +1,8 @@
 ## Class name
-Title
+Title / SubTitle
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the title.
+This class contains methods and properties corresponding to the title and the subtitle.
 
 ## Sub-Classes
 * [Font](font)
