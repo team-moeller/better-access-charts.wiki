@@ -24,7 +24,7 @@ The following sections contain a detailed description of the methods and propert
 ## Position
 
 ### Description:
-With this property you specify the position of the title.
+With this property you specify the position of the (sub)title.
 
 ### Possible values:
 * posTop
@@ -46,7 +46,7 @@ myChart.Title.Position
 ## Show
 
 ### Description:
-With this property you can specify if a title is shown.
+With this property you can specify if a (sub)title is shown.
 
 ### Default value:
 False
@@ -62,7 +62,7 @@ myChart.Title.Show = True
 ## Text
 
 ### Description:
-In this property you pass the text that is to be displayed as title.
+In this property you pass the text that is to be displayed as (sub)title.
 
 ### Default value:
 "My first Better Access Chart"
