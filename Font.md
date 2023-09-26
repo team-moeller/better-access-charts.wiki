@@ -94,7 +94,7 @@ myChart.DataLabels.Font.Size = 14
 ## Weight
 
 ### Description:
-With this property you can specify the font weight (boldness). By default, it is 'fwUndefined'.
+With this property you can specify the [font weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight) (boldness). By default, it is 'fwUndefined'.
 
 ### Possible values:
 - fwUndefined
