@@ -13,6 +13,7 @@ This class contains methods and properties corresponding to the font.
 * [IsBold](#isbold)
 * [IsItalic](#isitalic)
 * [Size](#size)
+* [Weight](#weight)
 <br>
 
 ## Detailed description
@@ -58,22 +59,6 @@ myChart.DataLabels.Font.Family = "Calibri"
 ### Related to:
 [Color](#color), [Size](#size)
 
-## IsBold
-
-### Description:
-With this property you can specify if the font is bold. By default, it is false.
-
-### Default value:
-False
-
-### Sample code:
-```vba
-myChart.DataLabels.Font.IsBold = True
-```
-
-### Related to:
-[Family](#family), [Color](#color)
-
 ## IsItalic
 
 ## Description:
@@ -101,6 +86,34 @@ With this property you can specify the font size. By default, the font size is 1
 ### Sample code:
 ```vba
 myChart.DataLabels.Font.Size = 14
+```
+
+### Related to:
+[Family](#family), [Color](#color)
+
+## Weight
+
+### Description:
+With this property you can specify the font weight (boldness). By default, it is 'fwUndefined'.
+
+### Possible values:
+- fwUndefined
+- fwThin
+- fwExtraLight
+- fwLight
+- fwNormal
+- fwMedium
+- fwSemiBold
+- fwBold
+- fwExtraBold
+- fwBlack
+
+### Default value:
+fwUndefined, which leads to fwNormal
+
+### Sample code:
+```vba
+myChart.DataLabels.Font.Weight = fwBold
 ```
 
 ### Related to:
