@@ -10,9 +10,8 @@ This class contains methods and properties corresponding to the font.
 ## Properties
 * [Color](#color)
 * [Family](#family)
-* [IsBold](#isbold)
-* [IsItalic](#isitalic)
 * [Size](#size)
+* [Style](#style)
 * [Weight](#weight)
 <br>
 
@@ -59,22 +58,6 @@ myChart.DataLabels.Font.Family = "Calibri"
 ### Related to:
 [Color](#color), [Size](#size)
 
-## IsItalic
-
-## Description:
-With this property you can specify if the font is italic. By default, it is false.
-
-## Default value:
-False
-
-## Sample code:
-```vba
-myChart.DataLabels.Font.IsItalic = True
-```
-
-## Related to:
-[Family](#family), [Color](#color)
-
 ## Size
 
 ### Description:
@@ -86,6 +69,28 @@ With this property you can specify the font size. By default, the font size is 1
 ### Sample code:
 ```vba
 myChart.DataLabels.Font.Size = 14
+```
+
+### Related to:
+[Family](#family), [Color](#color)
+
+## Style
+
+### Description:
+With this property you can specify the [font style](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style. By default, it is 'fsUndefined'.
+
+### Possible values:
+- fsUndefined
+- fsNormal
+- fsItalic
+- fsOblique
+
+### Default value:
+fsUndefined, which leads to fsNormal
+
+### Sample code:
+```vba
+myChart.DataLabels.Font.Style = fsItalic
 ```
 
 ### Related to:
