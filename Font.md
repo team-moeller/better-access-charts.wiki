@@ -77,7 +77,7 @@ myChart.DataLabels.Font.Size = 14
 ## Style
 
 ### Description:
-With this property you can specify the [font style](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style. By default, it is 'fsUndefined'.
+With this property you can specify the [font style](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style). By default, it is 'fsUndefined'.
 
 ### Possible values:
 - fsUndefined
