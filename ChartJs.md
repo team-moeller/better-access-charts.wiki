@@ -37,11 +37,11 @@ BAC.Scripts.ChartJS.SaveToDisk
 With this property you pass the url of the cdn of chart.js.
 
 ### Default value:
-https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js
+https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.0.1/Chart.umd.min.js
 
 ### Sample code:
 ```vba
-BAC.Scripts.ChartJS.CDN = "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js"
+BAC.Scripts.ChartJS.CDN = "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.0.1/Chart.umd.min.js"
 ```
 ### Related to:
 [Source](#Source), [PathFilename](#PathFilename)
@@ -52,11 +52,11 @@ BAC.Scripts.ChartJS.CDN = "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4
 With this property you pass the path to the chart.js file.
 
 ### Default value:
-CurrentProject.Path & "\Chart.min.js"
+CurrentProject.Path & "\Chart.umd.min.js"
 
 ### Sample code:
 ```vba
-BAC.Scripts.ChartJS.PathFilename = CurrentProject.Path & "\Chart.min.js"
+BAC.Scripts.ChartJS.PathFilename = CurrentProject.Path & "\Chart.umd.min.js"
 ```
 ### Related to:
 [Source](#Source), [CDN](#CDN)
