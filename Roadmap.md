@@ -28,8 +28,11 @@ This step is about finding a solution how to use Better Access Charts in reports
 ### ✔Level 7: Adaption to the new Access webbrowser control
 This step is about the necessary changes to adapt the new Access webbrowser control.
 
-## ✔Level 8: Adaptation to chart.js V3
+### ✔Level 8: Adaptation to chart.js V3
 This step is about making the necessary adjustments for version 3 of chart.js.
+
+## ✔Level 9: Adaptation to chart.js V4
+This step is about making the necessary adjustments for version 4 of chart.js.
 
 # Level next
 In further expansion stages, the aim will be to gradually implement further options in order to improve the functionality and to influence the appearance of the chart.
