@@ -27,6 +27,7 @@ This class contains methods and properties corresponding to the chart.
 * [ChartType](#charttype)
 * [Control](#control)
 * [DisplayIn](#displayin)
+* [Horizontal](#horizontal)
 * [ImageControl](#imagecontrol)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowDownloadLink](#showdownloadlink)
@@ -54,7 +55,7 @@ myChart.AreaFilled = True
 ```
 
 ### Related to:
-[ChartType](#charttype), [StackedChart](#stackedchart)
+[ChartType](#charttype), [Horizontal](#horizontal), [StackedChart](#stackedchart)
 
 
 ## AspectRatio
@@ -120,7 +121,7 @@ myChart.ChartType = chChartType.Line
 ```
 
 ### Related to:
-[AreaFilled](#areafilled), [StackedChart](#stackedchart)
+[AreaFilled](#areafilled), [Horizontal](#horizontal), [StackedChart](#stackedchart)
 
 
 ## Control
@@ -176,6 +177,27 @@ myChart.DisplayIn = chDisplayIn.chWebbrowserControl
 ### Related to:
 [CreateChart](#createchart)
 
+
+## Horizontal
+
+### Description:
+Here you can specify where the created chart is shown.
+The following values are available:
+* chWebBrowserControl
+* chWebBrowserActiveX
+* chImageControl
+* chSystemBrowser
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myChart.Horizontal = True
+```
+
+### Related to:
+[ChartType](#charttype), [AreaFilled](#areafilled), [StackedChart](#stackedchart)
 
 
 ## Init
@@ -272,7 +294,7 @@ False
 myChart.StackedChart = True
 ```
 ### Related to:
-[ChartType](#charttype), [AreaFilled](#areafilled)
+[ChartType](#charttype), [AreaFilled](#areafilled), [Horizontal](#horizontal)
 
 
 ## WebBrowserActiveX
