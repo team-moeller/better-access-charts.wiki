@@ -181,7 +181,7 @@ myChart.DisplayIn = chDisplayIn.chWebbrowserControl
 ## Horizontal
 
 ### Description:
-Here you can specify where the created chart is shown.
+Here you can specify if the created chart is shown horizontal (from left to right).
 
 Horizontal charts are only available for the following chart types:
 * line
