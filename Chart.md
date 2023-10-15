@@ -182,11 +182,10 @@ myChart.DisplayIn = chDisplayIn.chWebbrowserControl
 
 ### Description:
 Here you can specify where the created chart is shown.
-The following values are available:
-* chWebBrowserControl
-* chWebBrowserActiveX
-* chImageControl
-* chSystemBrowser
+
+Horizontal charts are only available for the following chart types:
+* line
+* bar
 
 ### Default value:
 False
