@@ -162,7 +162,6 @@ myChart.CreateChart
 Here you can specify where the created chart is shown.
 The following values are available:
 * chWebBrowserControl
-* chWebBrowserActiveX
 * chImageControl
 * chSystemBrowser
 
@@ -294,24 +293,6 @@ myChart.StackedChart = True
 ```
 ### Related to:
 [ChartType](#charttype), [AreaFilled](#areafilled), [Horizontal](#horizontal)
-
-
-## WebBrowserActiveX
-
-### Description:
-In this property you pass a reference to the web browser activex control in which the chart is to be displayed.<br>
-By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserActiveX".
-
-### Default value:
---
-
-### Sample code:
-```vba
-Set myChart.WebBrowserActiveX= Me.ctlWebbrowserActiveX
-```
-
-### Related to:
-[DisplayIn](#displayin)
 
 
 ## WebBrowserControl
