@@ -28,7 +28,6 @@ This class contains methods and properties corresponding to the chart.
 * [Control](#control)
 * [DisplayIn](#displayin)
 * [Horizontal](#horizontal)
-* [ImageControl](#imagecontrol)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowDownloadLink](#showdownloadlink)
 * [StackedChart](#stackedchart)
@@ -218,24 +217,6 @@ myChart.Init(Me.ctlWebBrowser)
 
 ### Related to:
 --
-
-
-## ImageControl
-
-### Description:
-In this property you pass a reference to the image control in which the chart is to be displayed.<br>
-By setting this property the value for the property [DisplayIn](#displayin) is set to "chImageControl".
-
-### Default value:
---
-
-### Sample code:
-```vba
-Set myChart.WebBrowserActiveX = Me.imgChart
-```
-
-### Related to:
-[DisplayIn](#displayin)
 
 
 ## SaveHtmlFileForDebugging
