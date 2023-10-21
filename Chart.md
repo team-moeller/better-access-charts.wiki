@@ -26,12 +26,11 @@ This class contains methods and properties corresponding to the chart.
 * [BackgroundColor](#backgroundcolor)
 * [ChartType](#charttype)
 * [DisplayIn](#displayin)
+* [EdgeBrowserControl](#edgebrowsercontrol)
 * [Horizontal](#horizontal)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
 * [ShowDownloadLink](#showdownloadlink)
 * [StackedChart](#stackedchart)
-* [WebBrowserActiveX](#webbrowseractivex)
-* [WebBrowserControl](#webbrowsercontrol)
 <br>
 
 ## Detailed description
@@ -141,7 +140,7 @@ myChart.CreateChart
 ### Description:
 Here you can specify where the created chart is shown.
 The following values are available:
-* chWebBrowserControl
+* chEdgeBrowserControl
 * chSystemBrowser
 
 ### Default value:
@@ -154,6 +153,24 @@ myChart.DisplayIn = chDisplayIn.chWebbrowserControl
 
 ### Related to:
 [CreateChart](#createchart)
+
+
+## EdgeBrowserControl
+
+### Description:
+In this property you pass a reference to the edge browser control in which the chart is to be displayed.<br>
+By setting this property the value for the property [DisplayIn](#displayin) is set to "chEdgeBrowserControl".
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myChart.EdgeBrowserControl= Me.ctlEdgebrowser
+```
+
+### Related to:
+[DisplayIn](#displayin)
 
 
 ## Horizontal
@@ -254,21 +271,3 @@ myChart.StackedChart = True
 ```
 ### Related to:
 [ChartType](#charttype), [AreaFilled](#areafilled), [Horizontal](#horizontal)
-
-
-## WebBrowserControl
-
-### Description:
-In this property you pass a reference to the web browser control in which the chart is to be displayed.<br>
-By setting this property the value for the property [DisplayIn](#displayin) is set to "chWebBrowserControl".
-
-### Default value:
---
-
-### Sample code:
-```vba
-Set myChart.WebBrowserControl= Me.ctlWebbrowser
-```
-
-### Related to:
-[DisplayIn](#displayin)
