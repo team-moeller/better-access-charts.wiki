@@ -25,7 +25,6 @@ This class contains methods and properties corresponding to the chart.
 * [AspectRatio](#aspectratio)
 * [BackgroundColor](#backgroundcolor)
 * [ChartType](#charttype)
-* [Control](#control)
 * [DisplayIn](#displayin)
 * [Horizontal](#horizontal)
 * [SaveHtmlFileForDebugging](#savehtmlfilefordebugging)
@@ -121,24 +120,6 @@ myChart.ChartType = chChartType.Line
 
 ### Related to:
 [AreaFilled](#areafilled), [Horizontal](#horizontal), [StackedChart](#stackedchart)
-
-
-## Control
-
-### Description:
-This property is write only.<br>
-This property accepts an object and assigns that control to the appropriate property according to its type.
-
-### Default value:
---
-
-### Sample code:
-```vba
-Set myChart.Control = Me.ctlWebbrowser
-```
-
-### Related to:
---
 
 
 ## CreateChart
