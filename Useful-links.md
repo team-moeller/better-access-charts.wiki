@@ -24,10 +24,8 @@ On this page I will post some useful links related to the web browser control an
 # Plug-Ins
 * Curated list of awesome things
   * https://github.com/chartjs/awesome
-* Colorschemes
-  * https://github.com/nagix/chartjs-plugin-colorschemes
-  * https://nagix.github.io/chartjs-plugin-colorschemes/
-  * https://nagix.github.io/chartjs-plugin-colorschemes/colorchart.html
+* Autocolors
+  * https://github.com/kurkle/chartjs-plugin-autocolors
 * Datalabels
   * https://github.com/chartjs/chartjs-plugin-datalabels
   * https://chartjs-plugin-datalabels.netlify.app/guide/
