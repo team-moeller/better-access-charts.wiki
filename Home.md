@@ -16,7 +16,7 @@ Some [useful links](wiki/useful-links) to learn more about chart.js or the webbr
 Learn more about [prerequisites to get started](wiki/Prerequisites-to-get-started).
 
 ## 🤝 [Contributions](contributions)
-Some information if you want to contribute to this project.
+Here is some information for those interested in contributing to this project.
 
 ## ⛔ [Limitations](limitations)
 This page shows in which situations Better Access Charts cannot be used.
