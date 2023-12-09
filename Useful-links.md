@@ -1,10 +1,10 @@
 On this page I will post some useful links related to the web browser control and chart.js.
 # Web browser control
-* Microsoft documentation EdgeBrowserControl object (Access)
+* Microsoft documentation EdgeBrowserControl object (Access):
   * https://learn.microsoft.com/en-us/office/vba/api/access.edgebrowsercontrol
 * Microsoft documentation WebBrowserControl object (Access):
   * https://docs.microsoft.com/en-us/office/vba/api/access.webbrowsercontrol
-* Everything You Never Wanted to Know About the Access Modern WebBrowser Control
+* Everything You Never Wanted to Know About the Access Modern WebBrowser Control:
   * https://www.devhut.net/everything-you-never-wanted-to-know-about-the-access-modern-web-browser-control/
 * Everything You Never Wanted to Know About the Access WebBrowser Control:
   * https://www.devhut.net/2019/10/18/everything-you-never-wanted-to-know-about-the-access-webbrowser-control/
@@ -22,14 +22,14 @@ On this page I will post some useful links related to the web browser control an
   * https://www.youtube.com/watch?v=P4QY81Ym1rE (German content)
 
 # Plug-Ins
-* Curated list of awesome things
+* Curated list of awesome things:
   * https://github.com/chartjs/awesome
-* Autocolors
+* Autocolors:
   * https://github.com/kurkle/chartjs-plugin-autocolors
-* Datalabels
+* Datalabels:
   * https://github.com/chartjs/chartjs-plugin-datalabels
   * https://chartjs-plugin-datalabels.netlify.app/guide/
-* Gauge
+* Gauge:
   * https://github.com/haiiaaa/chartjs-gauge
-* Styling options
+* Styling options:
   * https://nagix.github.io/chartjs-plugin-style/
