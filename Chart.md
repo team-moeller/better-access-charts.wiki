@@ -12,6 +12,7 @@ This class contains methods and properties corresponding to the chart.
 * [Defaults](defaults)
 * [Legend](legend)
 * [RadialAxis](axis)
+* [Subtitle](subtitle)
 * [Title](title)
 * [XAxis](axis)
 * [YAxis](axis)
