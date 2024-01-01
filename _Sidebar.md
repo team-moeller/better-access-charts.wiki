@@ -4,7 +4,6 @@
   * [BetterAccessCharts](betteraccesscharts)
     * [Chart](chart)
       * [Animation](animation)
-      * [ColorSchema](colorschema)
       * [Data](data)
       * [DataLabels](datalabels)
         * [Font](font)
