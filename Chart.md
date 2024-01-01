@@ -6,7 +6,6 @@ This class contains methods and properties corresponding to the chart.
 
 ## Sub-Classes
 * [Animation](animation)
-* [ColorSchema](colorschema)
 * [Data](data)
 * [DataLabels](datalabels)
 * [DataSource](datasource)
