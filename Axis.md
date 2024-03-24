@@ -26,7 +26,8 @@ The following sections contain a detailed description of the methods and propert
 
 ### Description:
 In this property you can control the type of the axis.<br>
-Usually, the default value gives satisfactory results.
+Usually, the default value gives satisfactory results.<br>
+This property is not available for radial axis.
 
 ### Possible values:
 - (not defined)
