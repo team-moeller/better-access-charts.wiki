@@ -52,7 +52,7 @@ You can specify the background color in four ways:
 
 ### Sample code:
 ```vba
-myChart.Chart.RadialAxis.Grid.Color = "red"
+myChart.Chart.XAxis.Grid.Color = "red"
 ```
 
 ### Related to:
@@ -68,7 +68,7 @@ With this property you can specify the width of the gridlines
 
 ### Sample code:
 ```vba
-myChart.Chart.RadialAxis.Grid.LineWidth = 2
+myChart.Chart.YAxis.Grid.LineWidth = 2
 ```
 
 ### Related to:
