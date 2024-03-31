@@ -22,7 +22,7 @@ The following sections contain a detailed description of the methods and propert
 ## Circular
 
 ### Description:
-With this property you can specify if the gridlines of a radial axis are round or square.
+With this property you can specify if the gridlines of a radial axis are round or square.<br>
 This property only has effect on radial axis.
 
 ### Default value:
