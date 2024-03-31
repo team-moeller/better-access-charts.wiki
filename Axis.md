@@ -7,9 +7,6 @@ This class contains methods and properties corresponding to the Radial-, the X- 
 ## Sub-Classes
 * [Grid](grid)
 
-## Sub-Classes
-* [Grid](grid)
-
 ## Methods
 * none
 
