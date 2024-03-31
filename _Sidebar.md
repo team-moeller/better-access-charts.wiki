@@ -21,6 +21,7 @@
       * [XAxis](axis)
         * [Grid](grid)
       * [YAxis](axis)
+        * [Grid](grid)
     * [Helper](helper)
     * [Scripts](scripts)
       * [ChartJs](chartjs)
