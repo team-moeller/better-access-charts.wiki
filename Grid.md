@@ -8,7 +8,7 @@ This class contains methods and properties corresponding to the grid.
 * none
 
 ## Properties
-* [Circular](circular)
+* [Circular](#circular)
 * [Color](#color)
 * [LineWidth](#linewidth)
 * [Show](#show)
