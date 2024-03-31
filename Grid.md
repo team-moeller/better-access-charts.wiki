@@ -85,24 +85,19 @@ myChart.Chart.DataLabels.Font.Color = "red"
 ### Related to:
 [Family](#family), [Size](#size)
 
+
 ## Show
 
 ### Description:
-With this property you can specify the font color. By default, the font color is black.
-
-You can specify the background color in four ways:
-* rgba-code: rgba(77,22,66,0.5)
-* rgb-code: rgb(128,255,73)
-* hex-code: #FF77A1
-* color name: green
+With this property you can specify, if the grid lines for the axis are shown.
 
 ### Default value:
-{empty}, which leads to black
+True
 
 ### Sample code:
 ```vba
-myChart.Chart.DataLabels.Font.Color = "red"
+myChart.Chart.RadialAxis.Grid.Show = True
 ```
 
 ### Related to:
-[Family](#family), [Size](#size)
+- -
