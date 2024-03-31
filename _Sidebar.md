@@ -13,6 +13,7 @@
       * [Legend](legend)
         * [Font](font)
       * [RadialAxis](axis)
+        *[Grid](grid)
       * [SubTitle](title)
         * [Font](font)
       * [Title](title)
