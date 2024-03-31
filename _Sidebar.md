@@ -19,6 +19,7 @@
       * [Title](title)
         * [Font](font)
       * [XAxis](axis)
+        * [Grid](grid)
       * [YAxis](axis)
     * [Helper](helper)
     * [Scripts](scripts)
