@@ -2,7 +2,7 @@
 RadialAxis / XAxis / YAxis
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the Radial-, the X- and the YAxis.
+This class contains methods and properties corresponding to the Radial-, the X- and the Y-Axis.
 
 ## Sub-Classes
 * [Grid](grid)
