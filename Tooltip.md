@@ -2,7 +2,7 @@
 Tooltip
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the grid.
+This class contains methods and properties corresponding to the tooltip.
 
 ## Methods
 * none
