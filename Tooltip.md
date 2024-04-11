@@ -41,6 +41,22 @@ myChart.Chart.Tooltip.BorderColor = "red"
 ### Related to:
 [BorderWidth](#borderwidth)
 
+## BorderWidth
+
+### Description:
+With this property you can specify if the width of the border of the tooltip.
+
+### Default value:
+0
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.BorderWidth = 2
+```
+
+### Related to:
+[BorderColor](#bordercolor)
+
 ## Enabled
 
 ### Description:
