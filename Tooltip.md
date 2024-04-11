@@ -29,7 +29,7 @@ The following sections contain a detailed description of the methods and propert
 ## BackgroundColor
 
 ### Description:
-With this property you can specify if the color og the background of the tooltip.
+With this property you can specify if the color of the background of the tooltip.
 
 ### Default value:
 --
