@@ -77,6 +77,40 @@ myChart.Chart.Tooltip.BorderWidth = 2
 [BorderColor](#bordercolor)
 
 
+## CaretSize
+
+### Description:
+With this property you can specify if the caret size of the tooltip.
+
+### Default value:
+5
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.CaretSize = 10
+```
+
+### Related to:
+[CaretPadding](#caretpadding)
+
+
+## CaretPadding
+
+### Description:
+With this property you can specify if the caret padding of the tooltip.
+
+### Default value:
+2
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.CaretPadding = 5
+```
+
+### Related to:
+[CaretSize](#caretsize)
+
+
 ## Enabled
 
 ### Description:
