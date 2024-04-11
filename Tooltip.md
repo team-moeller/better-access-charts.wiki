@@ -30,7 +30,7 @@ The following sections contain a detailed description of the methods and propert
 ## BackgroundColor
 
 ### Description:
-With this property you can specify if the color of the background of the tooltip.
+With this property you can specify the color of the background of the tooltip.
 
 ### Default value:
 --
@@ -64,7 +64,7 @@ myChart.Chart.Tooltip.BorderColor = "red"
 ## BorderWidth
 
 ### Description:
-With this property you can specify if the size of the border of the tooltip.
+With this property you can specify the size of the border of the tooltip.
 
 ### Default value:
 0
