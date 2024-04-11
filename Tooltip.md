@@ -50,7 +50,7 @@ myChart.Chart.Tooltip.BackgroundColor = "grey"
 With this property you can specify the color of the border of the tooltip.
 
 ### Default value:
---
+{nothing} which leads to 'rgba(0, 0, 0, 0)'
 
 ### Sample code:
 ```vba
