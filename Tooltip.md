@@ -25,6 +25,22 @@ The following sections contain a detailed description of the methods and propert
 <br>
 <br>
 
+## BorderColor
+
+### Description:
+With this property you can specify if the bordercolor of the tooltip.
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.BorderColor = "red"
+```
+
+### Related to:
+[BorderWidth](#borderwidth)
+
 ## Enabled
 
 ### Description:
