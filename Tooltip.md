@@ -8,7 +8,16 @@ This class contains methods and properties corresponding to the tooltip.
 * none
 
 ## Properties
+* [BorderColor](#bordercolor)
+* [BorderWidth](#borderwidth)
+* [BackgroundColor](#backgroundcolor)
+* [CaretSize](#caretsize)
+* [CaretPadding](#caretpadding)
+* [DisplayColors](#displaycolors)
 * [Enabled](#enabled)
+* [Padding](#padding)
+* [Position](#position)
+* [UsePointStyle](#usepointstyle)
 <br>
 
 ## Detailed description
