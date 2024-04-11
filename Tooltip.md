@@ -8,9 +8,9 @@ This class contains methods and properties corresponding to the tooltip.
 * none
 
 ## Properties
+* [BackgroundColor](#backgroundcolor)
 * [BorderColor](#bordercolor)
 * [BorderWidth](#borderwidth)
-* [BackgroundColor](#backgroundcolor)
 * [CaretSize](#caretsize)
 * [CaretPadding](#caretpadding)
 * [DisplayColors](#displaycolors)
@@ -24,6 +24,24 @@ This class contains methods and properties corresponding to the tooltip.
 The following sections contain a detailed description of the methods and properties.
 <br>
 <br>
+
+
+## BackgroundColor
+
+### Description:
+With this property you can specify if the color og the background of the tooltip.
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.BackgroundColor = "grey"
+```
+
+### Related to:
+[BorderWidth](#borderwidth)
+
 
 ## BorderColor
 
@@ -41,6 +59,7 @@ myChart.Chart.Tooltip.BorderColor = "red"
 ### Related to:
 [BorderWidth](#borderwidth)
 
+
 ## BorderWidth
 
 ### Description:
@@ -56,6 +75,7 @@ myChart.Chart.Tooltip.BorderWidth = 2
 
 ### Related to:
 [BorderColor](#bordercolor)
+
 
 ## Enabled
 
