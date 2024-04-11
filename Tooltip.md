@@ -11,6 +11,7 @@ This class contains methods and properties corresponding to the tooltip.
 * [BackgroundColor](#backgroundcolor)
 * [BorderColor](#bordercolor)
 * [BorderWidth](#borderwidth)
+* [CaretPadding](#caretpadding)
 * [CaretSize](#caretsize)
 * [CaretPadding](#caretpadding)
 * [DisplayColors](#displaycolors)
@@ -46,7 +47,7 @@ myChart.Chart.Tooltip.BackgroundColor = "grey"
 ## BorderColor
 
 ### Description:
-With this property you can specify if the bordercolor of the tooltip.
+With this property you can specify the color of the border of the tooltip.
 
 ### Default value:
 --
@@ -63,7 +64,7 @@ myChart.Chart.Tooltip.BorderColor = "red"
 ## BorderWidth
 
 ### Description:
-With this property you can specify if the width of the border of the tooltip.
+With this property you can specify if the size of the border of the tooltip.
 
 ### Default value:
 0
@@ -80,7 +81,7 @@ myChart.Chart.Tooltip.BorderWidth = 2
 ## CaretSize
 
 ### Description:
-With this property you can specify if the caret size of the tooltip.
+With this property you can specify the size, in px, of the tooltip arrow.
 
 ### Default value:
 5
@@ -97,7 +98,7 @@ myChart.Chart.Tooltip.CaretSize = 10
 ## CaretPadding
 
 ### Description:
-With this property you can specify if the caret padding of the tooltip.
+With this property you can specify the extra distance to move the end of the tooltip arrow away from the tooltip point.
 
 ### Default value:
 2
@@ -109,6 +110,23 @@ myChart.Chart.Tooltip.CaretPadding = 5
 
 ### Related to:
 [CaretSize](#caretsize)
+
+
+## DisplayColors
+
+### Description:
+With this property you can specify if color boxes are shown in the tooltip.
+
+### Default value:
+True
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.DisplayColors= False
+```
+
+### Related to:
+[UsePointStyle](#usepointstyle)
 
 
 ## Enabled
