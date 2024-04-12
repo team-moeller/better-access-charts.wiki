@@ -13,7 +13,6 @@ This class contains methods and properties related to the tooltip.
 * [BorderWidth](#borderwidth)
 * [CaretPadding](#caretpadding)
 * [CaretSize](#caretsize)
-* [CaretPadding](#caretpadding)
 * [DisplayColors](#displaycolors)
 * [Enabled](#enabled)
 * [Padding](#padding)
