@@ -2,7 +2,7 @@
 Animation
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the animation.
+This class contains methods and properties related to the animation.
 
 ## Methods
 * none
