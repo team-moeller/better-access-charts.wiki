@@ -32,6 +32,12 @@ The following sections contain a detailed description of the methods and propert
 ### Description:
 With this property you can specify the color of the background of the tooltip.
 
+You can specify the background color in four ways:
+* rgba-code: rgba(77,22,66,0.5)
+* rgb-code: rgb(128,255,73)
+* hex-code: #FF77A1
+* color name: green
+
 ### Default value:
 --
 
@@ -48,6 +54,12 @@ myChart.Chart.Tooltip.BackgroundColor = "grey"
 
 ### Description:
 With this property you can specify the color of the border of the tooltip.
+
+You can specify the background color in four ways:
+* rgba-code: rgba(77,22,66,0.5)
+* rgb-code: rgb(128,255,73)
+* hex-code: #FF77A1
+* color name: green
 
 ### Default value:
 {nothing} which leads to 'rgba(0, 0, 0, 0)'
@@ -168,12 +180,16 @@ myChart.Chart.Tooltip.Padding = 10
 ### Description:
 With this property you can specify the mode for positioning the tooltip.
 
+### Possible values:
+- ttpAverage
+- ttpNearest
+
 ### Default value:
-chTooltippPosition.ttpAverage
+ttpAverage
 
 ### Sample code:
 ```vba
-myChart.Chart.Tooltip.Position = chTooltippPosition.ttpNearest
+myChart.Chart.Tooltip.Position = ttpNearest
 ```
 
 ### Related to:
