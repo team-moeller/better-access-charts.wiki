@@ -161,3 +161,20 @@ myChart.Chart.Tooltip.Padding = 10
 
 ### Related to:
 --
+
+
+## Position
+
+### Description:
+With this property you can specify the mode for positioning the tooltip.
+
+### Default value:
+chTooltippPosition.ttpAverage
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.Position = chTooltippPosition.ttpNearest
+```
+
+### Related to:
+--
