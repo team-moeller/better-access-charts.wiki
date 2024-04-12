@@ -2,7 +2,7 @@
 Grid
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the grid.
+This class contains methods and properties related to the grid.
 
 ## Methods
 * none
