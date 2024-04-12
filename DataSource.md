@@ -2,7 +2,7 @@
 DataSource
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the data source for the chart.
+This class contains methods and properties related to the data source for the chart.
 
 ## Methods
 * [Init](#init)
