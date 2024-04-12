@@ -2,7 +2,7 @@
 Chart
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the chart.
+This class contains methods and properties related to the chart.
 
 ## Sub-Classes
 * [Animation](animation)
