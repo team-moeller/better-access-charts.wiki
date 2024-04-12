@@ -178,3 +178,20 @@ myChart.Chart.Tooltip.Position = chTooltippPosition.ttpNearest
 
 ### Related to:
 --
+
+
+## UsePointStyle
+
+### Description:
+With this property you can specify to use the corresponding point style instead of color boxes.
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.UsePointStyle = True
+```
+
+### Related to:
+[DisplayColors](#displaycolors)
