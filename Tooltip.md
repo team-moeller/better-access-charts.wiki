@@ -48,8 +48,8 @@ myChart.Chart.Tooltip.BackgroundColor = "grey"
 
 ### Related to:
 [BorderWidth](#borderwidth)
-
-
+<br>
+<br>
 ## BorderColor
 
 ### Description:
@@ -71,8 +71,8 @@ myChart.Chart.Tooltip.BorderColor = "red"
 
 ### Related to:
 [BorderWidth](#borderwidth)
-
-
+<br>
+<br>
 ## BorderWidth
 
 ### Description:
@@ -88,8 +88,8 @@ myChart.Chart.Tooltip.BorderWidth = 2
 
 ### Related to:
 [BorderColor](#bordercolor)
-
-
+<br>
+<br>
 ## CaretSize
 
 ### Description:
@@ -105,8 +105,8 @@ myChart.Chart.Tooltip.CaretSize = 10
 
 ### Related to:
 [CaretPadding](#caretpadding)
-
-
+<br>
+<br>
 ## CaretPadding
 
 ### Description:
@@ -122,8 +122,8 @@ myChart.Chart.Tooltip.CaretPadding = 5
 
 ### Related to:
 [CaretSize](#caretsize)
-
-
+<br>
+<br>
 ## DisplayColors
 
 ### Description:
@@ -139,8 +139,8 @@ myChart.Chart.Tooltip.DisplayColors= False
 
 ### Related to:
 [UsePointStyle](#usepointstyle)
-
-
+<br>
+<br>
 ## Enabled
 
 ### Description:
@@ -156,8 +156,8 @@ myChart.Chart.Tooltip.Enabled = False
 
 ### Related to:
 --
-
-
+<br>
+<br>
 ## Padding
 
 ### Description:
@@ -173,8 +173,8 @@ myChart.Chart.Tooltip.Padding = 10
 
 ### Related to:
 --
-
-
+<br>
+<br>
 ## Position
 
 ### Description:
@@ -194,8 +194,8 @@ myChart.Chart.Tooltip.Position = ttpNearest
 
 ### Related to:
 --
-
-
+<br>
+<br>
 ## UsePointStyle
 
 ### Description:
