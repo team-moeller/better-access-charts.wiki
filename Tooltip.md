@@ -144,3 +144,20 @@ myChart.Chart.Tooltip.Enabled = False
 
 ### Related to:
 --
+
+
+## Padding
+
+### Description:
+With this property you can specify the padding inside the tooltip.
+
+### Default value:
+6
+
+### Sample code:
+```vba
+myChart.Chart.Tooltip.Padding = 10
+```
+
+### Related to:
+--
