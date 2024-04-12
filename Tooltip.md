@@ -201,7 +201,7 @@ myChart.Chart.Tooltip.Position = ttpNearest
 ### Description:
 With this property you can specify to use the corresponding point style instead of color boxes.
 
-This property has only effect if "DisplayColors" is set to "True".
+This property only has an effect if "DisplayColors" is set to "True".
 
 ### Default value:
 False
