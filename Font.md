@@ -2,7 +2,7 @@
 Font
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the font.
+This class contains methods and properties related to the font.
 
 ## Methods
 * none
