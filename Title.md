@@ -2,7 +2,7 @@
 Title / SubTitle
 
 ## Purpose / Description
-This class contains methods and properties corresponding to the title and the subtitle.
+This class contains methods and properties related to the title and the subtitle.
 
 ## Sub-Classes
 * [Font](font)
