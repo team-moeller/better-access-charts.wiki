@@ -22,6 +22,7 @@ On this page I will post some useful links related to the web browser control an
   * https://www.youtube.com/watch?v=P4QY81Ym1rE (German content)
 * Video tutorials
   * https://www.youtube.com/@ChartJS-tutorials
+  * https://www.youtube.com/playlist?list=PLc1g3vwxhg1ULUTrmSrqwa1I75yndz3eb
 
 # Plug-Ins
 * Curated list of awesome things:
