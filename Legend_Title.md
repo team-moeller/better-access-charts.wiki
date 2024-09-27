@@ -12,7 +12,7 @@ This class contains methods and properties related to the title of the legend.
 * none
 
 ## Properties
-* [align](#align)
+* [Align](#align)
 * [Show](#show)
 * [Text](#text)
 <br>
