@@ -39,6 +39,8 @@ chAlign.alCenter
 myChart.Legend.Title.Align = chAlign.alEnd
 ```
 
+### Related to:
+[Show](#show), [Text](#text)
 ## Show
 
 ### Description:
