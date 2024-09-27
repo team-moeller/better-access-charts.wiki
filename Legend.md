@@ -6,6 +6,7 @@ This class contains methods and properties related to the legend.
 
 ## Sub-Classes
 * [Font](font)
+* [Title](legend_title)
 
 ## Methods
 * none
