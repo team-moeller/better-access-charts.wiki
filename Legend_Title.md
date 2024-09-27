@@ -21,6 +21,24 @@ This class contains methods and properties related to the title of the legend.
 The following sections contain a detailed description of the methods and properties.
 <br>
 <br>
+## Align
+
+### Description:
+With this property you specify the alignment of the legend title.
+
+### Possible values:
+* alStart
+* alCenter
+* alEnd
+
+### Default value:
+chAlign.alCenter
+
+### Sample code:
+```vba
+myChart.Legend.Title.Align = chAlign.alEnd
+```
+
 ## Show
 
 ### Description:
