@@ -16,6 +16,7 @@ This class contains methods and properties related to the title of the legend.
 * [Show](#show)
 * [Text](#text)
 <br>
+
 ## Detailed description
 The following sections contain a detailed description of the methods and properties.
 <br>
