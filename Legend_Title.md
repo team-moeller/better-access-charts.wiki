@@ -60,7 +60,7 @@ myChart.Legend.Title.Show = True
 ## Text
 
 ### Description:
-In this property you pass the text that is to be displayed as title of the legend.
+In this property you pass the text that will be displayed as the title of the legend.
 
 ### Default value:
 - (nothing)
