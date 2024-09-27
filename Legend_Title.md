@@ -1,1 +1,54 @@
-vv
+
+## Class name
+Legend_Title
+
+## Purpose / Description
+This class contains methods and properties related to the title of the legend.
+
+## Sub-Classes
+* [Font](font)
+
+## Methods
+* none
+
+## Properties
+* [align](#align)
+* [Show](#show)
+* [Text](#text)
+<br>
+
+## Detailed description
+The following sections contain a detailed description of the methods and properties.
+<br>
+<br>
+## Show
+
+### Description:
+With this property you can specify if a title for the legend is shown.
+
+### Default value:
+False
+
+### Sample code:
+```vba
+myChart.Legend.Title.Show = True
+```
+
+### Related to:
+[Align](#align), [Text](#text)
+
+## Text
+
+### Description:
+In this property you pass the text that is to be displayed as title of the legend.
+
+### Default value:
+- (nothing)
+
+### Sample code:
+```vba
+myChart.Legend.Title.Text = "I am the title"
+```
+
+### Related to:
+[Show](#show), [Align](#align)
