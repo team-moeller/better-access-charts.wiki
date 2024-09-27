@@ -1,6 +1,6 @@
 
 ## Class name
-Legend_Title
+Title
 
 ## Purpose / Description
 This class contains methods and properties related to the title of the legend.
