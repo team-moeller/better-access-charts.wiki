@@ -1,7 +1,7 @@
 This table provides a brief overview about the available versions and their capabilities.  
 The idea is to give you an overview which version suites your needs.
 
-| Version | significant change |chart.js|control|
+| Version | most important change |chart.js|control|
 |---|---|---|---|
 |4.00.06 |First release with chart.js 4.0.1|**>= 4.0.1**|edge browser|
 |3.04.16 |First release with chart.js 3.0.2. (Pre release)|**>= 3.0.2**|edge browser|
